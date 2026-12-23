@@ -1,0 +1,161 @@
+name: Daily list
+# The program and its data are in a private repo, checked out with ENGINE_KEY. This log is public, so tools/quiet.sh shows
+# counts only and keeps the full log there.
+on:
+  schedule:
+    # The post goes out at 19:00 IST. GitHub starts scheduled runs hours late (four to six in December 2026), so a start is
+    # asked for every hour and tools/evening.sh picks the one that makes the day's post; the others end in seconds.
+    - cron: "17 4-12 * * *"  # 09:47-17:47 IST: check every source at about 18:10, publish the list, post at 19:00
+    - cron: "17 14 * * *"   # 19:47 IST: Workday sites only (each run reads a quarter of them; Workday refuses more)
+    - cron: "17 17 * * *"   # 22:47 IST: Workday sites only
+    - cron: "17 20 * * *"   # 01:47 IST: Workday sites only; every Workday site is read once before each post
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the list (post to Telegram) after the check"
+        type: boolean
+        default: true
+      workday_part:
+        description: "Share of the Workday tenants to read, as k/n"
+        default: "0/4"
+      ats:
+        description: "Read only these job systems (comma-separated); empty for all"
+        default: ""
+permissions:
+  contents: write
+  pages: write
+concurrency: jobwatch
+jobs:
+  gate:
+    # A run started by hand goes straight on. A scheduled one for the day's post waits here until it is time to read.
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      go: ${{ steps.gate.outputs.go || 'true' }}
+    steps:
+      - if: github.event.schedule == '17 4-12 * * *'
+        uses: actions/checkout@v4
+        with:
+          repository: harsh7raj/jobwatch-engine
+          ssh-key: ${{ secrets.ENGINE_KEY }}
+          ref: main   # as it is now: a start that waited in the queue must see that today's post went out
+      - if: github.event.schedule == '17 4-12 * * *'
+        id: gate
+        run: bash tools/evening.sh gate
+  check:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: engine
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # as it is now, after the wait above
+          path: site
+      - uses: actions/checkout@v4
+        with:
+          repository: harsh7raj/jobwatch-engine
+          ssh-key: ${{ secrets.ENGINE_KEY }}
+          ref: main
+          path: engine
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt -r requirements-ai.txt
+      - run: pip install -r requirements-browser.txt && python -m playwright install --with-deps chromium
+      - name: Check the sources (and publish the day's list)
+        env:
+          JOBWATCH_AI: ${{ vars.JOBWATCH_AI }}                       # anthropic (default when a key is set) or openai
+          JOBWATCH_AI_KEY: ${{ secrets.ANTHROPIC_API_KEY }}       # your Anthropic API key
+          JOBWATCH_AI_BASE_URL: ${{ secrets.AI_BASE_URL }}        # optional: a gateway or another provider; leave unset for Anthropic
+          JOBWATCH_AI_MODEL: ${{ vars.JOBWATCH_AI_MODEL }}           # the gateway's alias for Claude Haiku, e.g. haiku
+          JOBWATCH_AI_MAX_JOBS: ${{ vars.JOBWATCH_AI_MAX_JOBS }}
+          JOBWATCH_AI_MAX_USD: ${{ vars.JOBWATCH_AI_MAX_USD }}
+          JOBWATCH_PAGE_URL: ${{ vars.JOBWATCH_PAGE_URL }}
+          JOBWATCH_PENDING: ${{ runner.temp }}/edition.json
+          SCHEDULE: ${{ github.event.schedule }}
+          IN_PUBLISH: ${{ github.event.inputs.publish }}
+          IN_PART: ${{ github.event.inputs.workday_part }}
+          IN_ATS: ${{ github.event.inputs.ats }}
+        run: |
+          # Workday refuses an address that reads many tenants in one go, so each of the day's four runs reads a quarter.
+          case "$SCHEDULE" in
+            "17 4-12 * * *") PART=0/4; CMD="run" ;;
+            "17 14 * * *") PART=1/4; CMD="check --ats workday" ;;
+            "17 17 * * *") PART=2/4; CMD="check --ats workday" ;;
+            "17 20 * * *") PART=3/4; CMD="check --ats workday" ;;
+            *)             PART="${IN_PART:-0/4}"   # started by hand
+                           if [ "$IN_PUBLISH" = "false" ]; then CMD="check"; else CMD="run"; fi
+                           if [ -n "$IN_ATS" ]; then CMD="$CMD --ats $IN_ATS"; fi ;;
+          esac
+          echo "python -m jobwatch $CMD  (Workday share $PART)"
+          rm -f state/last_run.log
+          JOBWATCH_WORKDAY_PART="$PART" bash tools/quiet.sh python -m jobwatch $CMD
+      - name: Save the state, then the website
+        id: save
+        run: |
+          git config --global user.name "jobwatch-bot"
+          git config --global user.email "jobwatch-bot@users.noreply.github.com"
+          git add state digests docs data/coverage.md
+          git diff --cached --quiet || git commit -q -m "Daily check $(date -u +%F\ %H:%M)"
+          git pull -q --rebase --autostash
+          git push -q
+          python tools/publish_site.py ../site
+          cd ../site
+          git add docs
+          git diff --cached --quiet || git commit -q -m "Update the board $(date -u +%F\ %H:%M)"
+          git pull -q --rebase --autostash
+          git push -q
+          if [[ -f "$RUNNER_TEMP/edition.json" ]]; then
+            echo "edition_ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Wait for the saved edition on GitHub Pages
+        if: steps.save.outputs.edition_ready == 'true' && vars.JOBWATCH_PAGE_URL != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOARD: ${{ vars.JOBWATCH_PAGE_URL }}
+        run: |
+          file=$(jq -r .edition "$RUNNER_TEMP/edition.json")
+          # A push made by GITHUB_TOKEN can skip the normal Pages build.
+          for attempt in {1..40}; do
+            if curl -fsSL --max-time 15 "${BOARD%/}/editions/$file?check=$attempt" -o "$RUNNER_TEMP/live.html" &&
+                cmp -s "$RUNNER_TEMP/live.html" "../site/docs/editions/$file"; then
+              exit 0
+            fi
+            if [[ $attempt == 5 ]]; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Waiting for the automatic build"
+            fi
+            sleep 10
+          done
+          echo "::error::The edition is unavailable. Telegram delivery withheld."
+          exit 1
+      - name: Hold the post until 19:00 IST
+        if: steps.save.outputs.edition_ready == 'true' && github.event.schedule == '17 4-12 * * *'
+        run: bash tools/evening.sh hold
+      - name: Deliver the edition and record announcements
+        if: steps.save.outputs.edition_ready == 'true'
+        env:
+          JOBWATCH_PENDING: ${{ runner.temp }}/edition.json
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          code=0
+          bash tools/quiet.sh python -c 'from jobwatch.publish import deliver_pending; deliver_pending()' || code=$?   # the attempt is recorded either way
+          git add state
+          git diff --cached --quiet || git commit -q -m "Record delivered job announcements"
+          git pull -q --rebase --autostash
+          git push -q
+          exit $code
+      - name: Keep the log of a failed run
+        if: failure()
+        run: |
+          git config --global user.name "jobwatch-bot"
+          git config --global user.email "jobwatch-bot@users.noreply.github.com"
+          [ -f state/last_run.log ] || exit 0
+          git add state/last_run.log
+          git diff --cached --quiet || git commit -q -m "Log of a failed run"
+          git pull -q --rebase --autostash
+          git push -q

@@ -1,0 +1,33 @@
+name: Coverage audit (weekly)
+on:
+  schedule:
+    - cron: "0 20 * * 0"   # Monday 01:30 IST, weekly: adds newly listed India companies, then finds every company's careers page and job system
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency: jobwatch
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: harsh7raj/jobwatch-engine
+          ssh-key: ${{ secrets.ENGINE_KEY }}
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pip install -r requirements-browser.txt && python -m playwright install --with-deps chromium
+      - run: rm -f state/last_run.log && bash tools/quiet.sh python -m jobwatch discover
+      - run: bash tools/quiet.sh python -m jobwatch audit --force
+      - if: always()
+        run: |
+          git config user.name "jobwatch-bot"
+          git config user.email "jobwatch-bot@users.noreply.github.com"
+          git add data/companies.json data/audit.json data/coverage.md data/sources.json state/last_run.log
+          git diff --cached --quiet || git commit -q -m "Coverage audit $(date -u +%F)"
+          git pull -q --rebase --autostash
+          git push -q
