@@ -45,12 +45,14 @@
   .summary { font-size: 13px; margin-top: 3px; }
   footer { padding: 16px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); }
   .how { background: var(--chip); border-radius: 8px; padding: 10px 12px; margin: 10px 0; font-size: 13px; }
+  #visitors { margin: 8px 0 0; color: var(--soft, var(--muted)); font-size: 14px; }
 </style>
 </head>
 <body>
 <header>
   <h1>Early-career tech jobs in India</h1>
   <div class="sub" id="sub">Loading the list…</div>
+  <p id="visitors" hidden title="Estimated unique browsers across Jobwatch. Viewing now counts visible, connected sessions."></p>
 </header>
 <div class="seg" role="tablist" aria-label="Which roles to show">
   <button id="v-new" role="tab">Newly found</button><button id="v-all" role="tab" class="on">All open</button>
@@ -187,6 +189,13 @@
   $('v-all').addEventListener('click', () => view('all'));
   render();
 })();
+</script>
+<script>
+if (location.origin === 'https://harsh7raj.github.io' && location.pathname.startsWith('/jobwatch/')) {
+  const script = document.createElement('script');
+  script.src = '/jobwatch/visitors.js';
+  document.head.append(script);
+}
 </script>
 </body>
 </html>

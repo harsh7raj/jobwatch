@@ -55,6 +55,7 @@
   .empty { color: var(--muted); padding: 20px 0; }
   #top { position: fixed; right: 16px; bottom: 16px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 999px; padding: 8px 12px; font: inherit; font-size: 13px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.2); display: none; }
   footer { padding: 16px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); }
+  #visitors { margin: 8px 0 0; color: var(--soft, var(--muted)); font-size: 14px; }
 </style>
 </head>
 <body>
@@ -62,6 +63,7 @@
   <h1>Early-career tech jobs in India</h1>
   <p class="tagline">Internships and roles for freshers and engineers with up to 2 years of experience, read every day from companies’ own careers pages.</p>
   <div class="stats" id="stats"><span class="stat">Loading the list…</span></div>
+  <p id="visitors" hidden title="Estimated unique browsers across Jobwatch. Viewing now counts visible, connected sessions."></p>
 </header>
 <div class="seg" role="tablist" aria-label="Which roles to show">
   <button id="v-new" role="tab">New today</button><button id="v-all" role="tab" class="on">All open</button>
@@ -270,6 +272,13 @@
   readLink();
   render();
 })();
+</script>
+<script>
+if (location.origin === 'https://harsh7raj.github.io' && location.pathname.startsWith('/jobwatch/')) {
+  const script = document.createElement('script');
+  script.src = '/jobwatch/visitors.js';
+  document.head.append(script);
+}
 </script>
 </body>
 </html>

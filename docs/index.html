@@ -119,6 +119,7 @@
   }
   @media (max-width: 370px) { .tabs button svg { display: none; } .tabs button { font-size: 14px; } }
   @media (max-width: 335px) { .tabs button { padding-left: 3px; padding-right: 3px; font-size: 13px; } }
+  #visitors { margin: 8px 0 0; color: var(--soft, var(--muted)); font-size: 14px; }
 </style>
 <script>
   // Before the first paint, so the page never flashes the other theme. Dark unless the visitor has chosen light here.
@@ -151,6 +152,7 @@
     </div>
     <h1>Early-career tech jobs in India</h1>
     <ul class="stats" id="stats"><li>Loading the list…</li></ul>
+    <p id="visitors" hidden title="Estimated unique browsers across Jobwatch. Viewing now counts visible, connected sessions."></p>
   </header>
   <div class="tabs" role="tablist" aria-label="Which roles to show">
     <button id="v-new" role="tab" aria-controls="list"><span id="t-new">New today</span> <span class="n" id="n-new">0</span></button>
@@ -189,7 +191,7 @@
   const icon = (id, cls) => `<svg class="i ${cls || ''}" aria-hidden="true"><use href="#${id}"/></svg>`;
   const plural = (n, one, many) => `${fmt(n)} ${n === 1 ? one : many}`;
 
-  // What a visitor keeps (saved roles, the theme) stays in this browser. Nothing is sent anywhere.
+  // Saved roles and the theme stay in this browser.
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem('jobwatch.' + k)) ?? d; } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem('jobwatch.' + k, typeof v === 'string' ? v : JSON.stringify(v)); return true; } catch (e) { return false; } }
@@ -383,6 +385,13 @@
   readLink();
   render();
 })();
+</script>
+<script>
+if (location.origin === 'https://harsh7raj.github.io' && location.pathname.startsWith('/jobwatch/')) {
+  const script = document.createElement('script');
+  script.src = '/jobwatch/visitors.js';
+  document.head.append(script);
+}
 </script>
 </body>
 </html>
