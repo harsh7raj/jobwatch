@@ -217,9 +217,10 @@
     return;
   }
   const jobs = data.jobs || [], c = data.counts || {};
-  // Launch only: the live board opens on every role an employer posted in the last week, not just the day's own. Saved
-  // editions, the PDF and Telegram are untouched. It ends by itself with the first list after this day; then delete it.
-  const launch = !edition && data.day <= '2026-12-25';
+  // Launch only: the live board opens on every role an employer posted in the last week, not just the day's own. The
+  // day's editions, PDF and post are untouched. On the live board it ends by itself with the first list after this day; the
+  // one saved launch edition says data.launch and keeps it, so leave that part in new pages only if another is made.
+  const launch = data.launch || (!edition && data.day <= '2026-12-25');
   if (launch) {
     jobs.forEach(j => { j.new = j.posted_days != null && j.posted_days >= 0 && j.posted_days <= 7; });
     c.new = jobs.filter(j => j.new && j.verdict === 'in').length;
