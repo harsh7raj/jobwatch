@@ -1,6 +1,6 @@
-# Early-career tech jobs in India — 27 Dec 2026
+# Early-career tech jobs in India — 28 Dec 2026
 
-Tracking 1,861 companies · 1,510 successfully checked in the past 24 hours. Jobwatch lists open tech roles for freshers, interns and engineers with up to 2 years of experience. **0 new today** from 0 companies · 111 this week · 704 open in all. The AI step did not run, so experience comes from the posting text where it was stated.
+Tracking 1,864 companies · 1,494 successfully checked in the past 24 hours. Jobwatch lists open tech roles for freshers, interns and engineers with up to 2 years of experience. **17 new today** from 10 companies · 124 this week · 733 open in all. The AI step did not run, so experience comes from the posting text where it was stated.
 
 Browse and filter on the web: https://harsh7raj.github.io/jobwatch/
 
@@ -10,11 +10,56 @@ Browse and filter on the web: https://harsh7raj.github.io/jobwatch/
 2. Open ChatGPT, Claude or Gemini. Attach this file and your resume.
 3. Paste: *Here is my resume and a list of open early-career tech jobs in India. Pick the 15 jobs that fit my skills, experience and preferred cities best. For each one give the company, the title, one line on why it fits, and the apply link. Then list the three skills I should highlight for them.*
 
-## New today (0)
+## New today (17)
 
-Nothing here today.
+### Tier A · 7 roles from 5 companies
 
-## Earlier this week (111)
+**Amazon**
+- **Business Intel Engineer I, FinOps** · Bengaluru · 2+ yrs · full-time · [apply](https://www.amazon.jobs/en/jobs/10635021/business-intel-engineer-i-finops)
+- **Business Intelligence Engineer, WWGS GRIT** · Bengaluru · 2+ yrs · [apply](https://www.amazon.jobs/en/jobs/10634461/business-intelligence-engineer-wwgs-grit)
+
+**Ansys**
+- **Salesforce Developer** · Bengaluru · 2+ yrs · [apply](https://careers.synopsys.com/job/hyderabad/salesforce-developer/44408/94055936032)
+
+**Arm**
+- **Associate Software Engineer - Flow Development** · Bengaluru · 2+ yrs · full-time · [apply](https://careers.arm.com/job/bengaluru/associate-software-engineer-flow-development/33099/103993764976)
+- **Software Engineer - Chip Methodolody and Automation** · Bengaluru · 2+ yrs · [apply](https://careers.arm.com/job/bengaluru/software-engineer-chip-methodolody-and-automation/33099/104592749328)
+
+**Optum (UnitedHealth Group)**
+- **Data Engineering Analyst** · Bengaluru · 1+ yrs · [apply](https://careers.unitedhealthgroup.com/job/bengaluru/data-engineering-analyst/34088/105147067744)
+
+**Oracle (OCI, Oracle Health)**
+- **Application Software Engineer 1** · Bengaluru · fresher · full-time · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354416)
+
+---
+
+### Tier B · 9 roles from 4 companies
+
+**Citi**
+- **Credit Portfolio Analytics - Existing Customer Management - Analyst I** · Bengaluru · fresher · full-time · [apply](https://citi.eightfold.ai/careers/job/859039678903-credit-portfolio-analytics-existing-customer-management-analyst-i-gurugram-hary%C4%81na-india?domain=citi.com)
+- **Application Development Intermediate Programmer Analyst\_ Linux/ Unix, Spark, AWS** · Chennai · 2+ yrs · [apply](https://citi.eightfold.ai/careers/job/859039177068-application-development-intermediate-programmer-analyst-linux-unix-spark-aws-chennai-tamil-n%C4%81du-india?domain=citi.com)
+- **Applications Development Intermediate Programmer Analyst** · Chennai · 2+ yrs · [apply](https://citi.eightfold.ai/careers/job/859039509781-applications-development-intermediate-programmer-analyst-chennai-tamil-n%C4%81du-india?domain=citi.com)
+- **Java Full stack Developer** · Chennai · 2+ yrs · [apply](https://citi.eightfold.ai/careers/job/859039458305-java-full-stack-developer-chennai-tamil-n%C4%81du-india?domain=citi.com)
+- **Junior iOS Developer** · Chennai · 2+ yrs · [apply](https://citi.eightfold.ai/careers/job/859039586951-junior-ios-developer-chennai-tamil-n%C4%81du-india?domain=citi.com)
+
+**Comcast**
+- **Data Analyst 2** · Chennai · 2+ yrs · [apply](https://jobs.comcast.com/job/chennai/data-analyst-2/45483/105157635904)
+
+**Moody's**
+- **Analytics & Modeling Analyst** · Bengaluru · fresher · [apply](https://careers.moodys.com/en/job/bengaluru/analytics-and-modeling-analyst/49841/102150408432)
+- **Analytics & Modeling Analyst - Flood Modeller** · Bengaluru · fresher · [apply](https://careers.moodys.com/en/job/bengaluru/analytics-and-modeling-analyst-flood-modeller/49841/102167546064)
+
+**Sanofi**
+- **Analyst – Python Developer** · Hyderabad · 2+ yrs · [apply](https://jobs.sanofi.com/en/job/hyderabad/analyst-python-developer/2649/47643892608)
+
+---
+
+### Tier C · 1 role from 1 company
+
+**DHL IT Services**
+- **Intern - Process Automation** · Chennai · fresher · internship · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV393872ENGLOBALEXTERNAL)
+
+## Earlier this week (107)
 
 ### Tier A · 18 roles from 7 companies
 
@@ -47,7 +92,7 @@ Nothing here today.
 
 ---
 
-### Tier B · 19 roles from 11 companies
+### Tier B · 17 roles from 10 companies
 
 **Amgen**
 - **Associate - Incentive Compensation Inquiry & Data Operations** · Hyderabad · 1+ yrs · [apply](https://careers.amgen.com/en/job/hyderabad/associate-incentive-compensation-inquiry-and-data-operations/87/95334439600)
@@ -59,14 +104,10 @@ Nothing here today.
 - **Associate Software Engineer, Salesforce** · Hyderabad · 2+ yrs · full-time · [apply](https://careers.amgen.com/en/job/hyderabad/associate-software-engineer-salesforce/87/100381154208)
 - **Associcate Python Developer- Backend (Commercialization Technology)** · Hyderabad · 2+ yrs · [apply](https://careers.amgen.com/en/job/hyderabad/associcate-python-developer-backend-commercialization-technology/87/101898173056)
 
-**Bristol Myers Squibb**
-- **Analytics Engineer I , Commercialization** · Hyderabad · 1+ yrs · full-time · [apply](https://jobs.bms.com/careers/job/137483888898)
-
 **Energy Exemplar**
 - **Cloud Operations Engineer** · Pune · 2+ yrs · [apply](https://job-boards.greenhouse.io/energyexemplarllc/jobs/5520003008)
 
 **Infor**
-- **Software Engineer, Associate ( Python with AI )** · Hyderabad · 1+ yrs · [apply](https://careers.infor.com/en/postings/2039dcdc-4ee3-48f3-be91-de19b821cdd1)
 - **Software Engineer ( Birst )** · Ahmedabad · 2+ yrs · full-time · [apply](https://careers.infor.com/en/postings/7e18ebdc-dbb3-47fe-ac58-80c80e4c3dea)
 
 **JLL**
@@ -92,11 +133,10 @@ Nothing here today.
 
 ---
 
-### Tier C · 74 roles from 21 companies
+### Tier C · 72 roles from 20 companies
 
 **Accenture**
 - **Custom Software Engineer** · Chennai, Bengaluru, Hyderabad +3 · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5618897-S2031111_en&title=Custom%20Software%20Engineer) · 25 openings, all on the web page
-- **Web Developer Associate** · Mumbai · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01677223_en&title=Web%20Developer%20Associate)
 - **Web Developer New Associate** · Mumbai · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01674390_en&title=Web%20Developer%20New%20Associate)
 
 **Ascendion**
@@ -148,9 +188,6 @@ Nothing here today.
 **SentinelOne**
 - **Software Engineer in Test** · Bengaluru · 2+ yrs · [apply](https://www.sentinelone.com/jobs/?gh_jid=8222079003)
 
-**Sprinto**
-- **Full-Stack Engineer - Remote** · Bengaluru · 2+ yrs · [apply](https://jobs.lever.co/Sprinto/87917894-f1b7-4921-93aa-d28129783a63)
-
 **TE Connectivity**
 - **PRODUCT ENGINEER I** · Bengaluru · 1+ yrs · full-time · [apply](https://careers.te.com/job/Bangalore-PRODUCT-ENGINEER-I-KA-560066/1438981500/)
 
@@ -161,13 +198,13 @@ Nothing here today.
 - **SDE II** · Bengaluru · 2+ yrs · [apply](https://zee.sensehq.com/careers/jobs/5301) · 2 openings, all on the web page
 - **SDE-II** · Bengaluru · 2+ yrs · [apply](https://zee.sensehq.com/careers/jobs/5300)
 
-## Worth a look (1621)
+## Worth a look (2111)
 
 The posting does not say how much experience it wants, or the AI was unsure; check before applying.
 
 ---
 
-### Tier A · 319 roles from 53 companies
+### Tier A · 354 roles from 57 companies
 
 **Addverb Technologies**
 - **Automation Engineer** · India · exp. not stated · [apply](https://career.hrone.cloud/career-portal?appId=7tWNRPWSUZu0VguJmvSJXMyljfO8M7QCdHmvF4VcAcNIOcixYwKl-ii2unEc37eeaSQ0cNuvKQZ9w-Mm0DSY-sptVvdx4sR5aFgWpv1_fBiLiCQ_FjkslFnESW19alwz&dc=addverb&rqt=UVozgs-AUV1ILPLBxDlf7A&cc=P3WIS3az9HUC6WAJ9eS1Rg)
@@ -177,6 +214,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Technical Consultant** · Bengaluru · exp. not stated · [apply](https://careers.adobe.com/us/en/job/ADOBUSR174253EXTERNALENUS)
 
 **Amazon**
+- **Catalog Specialist, WWRR Science Annotation Team** · Hyderabad · 1+ yrs · [apply](https://www.amazon.jobs/en/jobs/10637752/catalog-specialist-wwrr-science-annotation-team)
 - **AI Benchmarking Spec. -Spanish** · Bengaluru · exp. not stated · [apply](https://www.amazon.jobs/en/jobs/10637634/ai-benchmarking-spec-spanish)
 - **Applied Scientist I, Prime Video Experiences Technology** · Bengaluru · exp. not stated · [apply](https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology)
 - **System Devlopment Engineer** · Chennai · exp. not stated · [apply](https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer)
@@ -186,7 +224,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Rights Reviewer - Books Risk, Amazon** · Chennai · 2+ yrs · [apply](https://www.amazon.jobs/en/jobs/10635355/rights-reviewer-books-risk-amazon)
 - **Risk Specialist I , Selling Partner Identity Verification (SPIV)** · Bengaluru · 2+ yrs · [apply](https://www.amazon.jobs/en/jobs/10629278/risk-specialist-i-selling-partner-identity-verification-spiv) · 3 openings, all on the web page
 - **Support Engineer II, CMT Tech Support** · Bengaluru · 2+ yrs · [apply](https://www.amazon.jobs/en/jobs/10634418/support-engineer-ii-cmt-tech-support)
-- **Support Engineer, Amazon Pharmacy Operations** · Bengaluru · 2+ yrs · [apply](https://www.amazon.jobs/en/jobs/10635347/support-engineer-amazon-pharmacy-operations)
+- …and 1 more from Amazon in `open.md` and on the web page
 
 **American Express**
 - **Analyst Data Governance & Management** · Gurugram · exp. not stated · [apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017976) · 2 openings, all on the web page
@@ -198,8 +236,12 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Analyst-Risk Management** · Gurugram, Bengaluru · exp. not stated · [apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018275) · 2 openings, all on the web page
 - **Apprentice** · Gurugram · fresher · full-time · [apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017293) · 4 openings, all on the web page
 - **Associate-Digital Product Management** · Gurugram · exp. not stated · [apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018125)
-- **Financial Analyst** · Gurugram, Bengaluru · exp. not stated · [apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017172) · 3 openings, all on the web page
+- **Financial Analyst** · Gurugram, Bengaluru · exp. not stated · [apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017172) · 4 openings, all on the web page
 - …and 3 more from American Express in `open.md` and on the web page
+
+**Ansys**
+- **Salesforce Developer** · Bengaluru · exp. not stated · [apply](https://careers.synopsys.com/job/bengaluru/salesforce-developer/44408/103243255312)
+- **Vulnerability Management Analyst Semiconductor Ip** · Bengaluru · exp. not stated · [apply](https://careers.synopsys.com/job/bengaluru/vulnerability-management-analyst-semiconductor-ip/44408/101868933504)
 
 **Apple**
 - **Database Engineer (Search SRE)** · Hyderabad · exp. not stated · [apply](https://jobs.apple.com/en-in/details/200701643/database-engineer-search-sre)
@@ -212,6 +254,12 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Arista Networks**
 - **IT Business Analyst II** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/aristanetworks/744000168790995)
 - **Salesforce Support Engineer (Techno Functional)** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/aristanetworks/744000168568008)
+
+**Arm**
+- **AI and Automation Engineer** · Bengaluru · exp. not stated · [apply](https://careers.arm.com/job/bengaluru/ai-and-automation-engineer/33099/103454416960)
+- **AI/ML Automation Engineer** · Bengaluru · exp. not stated · [apply](https://careers.arm.com/job/bengaluru/ai-ml-automation-engineer/33099/104671169088)
+- **Engineer - CAD SW** · Bengaluru · exp. not stated · [apply](https://careers.arm.com/job/bengaluru/engineer-cad-sw/33099/101024460784)
+- **Tools & Licensing Applications Engineer** · Bengaluru · exp. not stated · [apply](https://careers.arm.com/job/bengaluru/tools-and-licensing-applications-engineer/33099/95071318624)
 
 **athenahealth**
 - **Integration Connectivity Support Analyst** · Chennai · exp. not stated · [apply](https://careers.athenahealth.com/us/en/job/ATHAHHUSR15789EXTERNALENUS)
@@ -226,6 +274,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Specialist, Infrastructure Engineer II** · Pune · exp. not stated · [apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY/job/84689)
 
 **BT Group**
+- **Cloud Engineering Professional** · Bengaluru · exp. not stated · [apply](https://jobs.bt.com/BT/job/Bengaluru-Cloud-Engineering-Professional-560103/1378761057/)
 - **Cloud Engineering Specialist** · Bengaluru · exp. not stated · [apply](https://jobs.bt.com/BT/job/Bengaluru-Cloud-Engineering-Specialist-560103/1381012457/)
 - **Customer Solutions Design Analyst** · Bengaluru, Gurugram · exp. not stated · [apply](https://jobs.bt.com/BT/job/Bengaluru-Customer-Solutions-Design-Analyst-560103/1377840657/) · 2 openings, all on the web page
 - **Customer Solutions Design Specialist** · Gurugram, Bengaluru · exp. not stated · [apply](https://jobs.bt.com/BT/job/Gurugram-Customer-Solutions-Design%C2%A0Specialist-122016/1377848657/) · 2 openings, all on the web page
@@ -235,8 +284,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Software Engineering Practitioner** · Bengaluru · exp. not stated · [apply](https://jobs.bt.com/BT/job/Bengaluru-Software-Engineering-Practitioner-560103/1380906457/) · 2 openings, all on the web page
 - **Software Engineering Professional** · Bengaluru · exp. not stated · [apply](https://jobs.bt.com/BT/job/Bengaluru-Software-Engineering-Professional-560103/1376192557/) · 2 openings, all on the web page
 - **Software Engineering Professional Talent Development** · Bengaluru · exp. not stated · [apply](https://jobs.bt.com/BT/job/Bengaluru-Software-Engineering-Professional-Talent-Development-560103/1380265957/)
-- **Technical delivery professional** · Bengaluru · exp. not stated · [apply](https://jobs.bt.com/BT/job/Bengaluru-Technical-delivery-professional-560103/1380437557/)
-- …and 3 more from BT Group in `open.md` and on the web page
+- …and 5 more from BT Group in `open.md` and on the web page
 
 **Cisco**
 - **Employee Relations Consultant** · Bengaluru · exp. not stated · [apply](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033903EXTERNALENGLOBAL)
@@ -263,7 +311,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Quantitative Investment Solutions (QIS) Trading, AS** · Mumbai · exp. not stated · [apply](https://careers.db.com/professionals/search-roles/#/professional/job/76954)
 
 **Evernorth (Cigna)**
-- **HIH - Co-Op/Intern (Non-US Only)** · Hyderabad · fresher · internship · [apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013370) · 2 openings, all on the web page
+- **HIH - Co-Op/Intern (Non-US Only)** · Hyderabad · fresher · internship · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26015537EXTERNALENUS) · 3 openings, all on the web page
 
 **F5**
 - **Cloud Infrastructure / Platform Engineer - FinOps** · Hyderabad · exp. not stated · [apply](https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Hyderabad-SEZ/Cloud-Infrastructure---Platform-Engineer---FinOps_RP1039790)
@@ -286,10 +334,13 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Revenue Operations Analyst II** · India · 2+ yrs · [apply](https://jobs.lever.co/gohighlevel/6a35e38e-bd25-441e-be7d-d0e37954544c)
 
 **HPE**
+- **Cloud and SDN developer** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1219035EXTERNALENUS)
+- **Cloud Developer** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1219525EXTERNALENUS)
 - **Distinguished Technologist AI Architecture / Engineering** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1220056EXTERNALENUS)
 - **HPC Expert – ClearML & Confidential Computing** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1219190EXTERNALENUS) · 4 openings, all on the web page
 - **Networking Software Engineer – Data Plane** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1219753EXTERNALENUS)
 - **Redhat Technical Solution Expert** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1219070EXTERNALENUS) · 2 openings, all on the web page
+- **Software Developer** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1220172EXTERNALENUS)
 - **Software Engineer Testing - Routing Protocols** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1219513EXTERNALENUS)
 - **SW Engineer Quality Assurance** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1220124EXTERNALENUS)
 - **Systems/Software Engineer II - Platforms Developer (MacSec, Timing, Optics)** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1219454EXTERNALENUS)
@@ -297,24 +348,20 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **HSBC**
 - **Business Analyst** · Bengaluru · exp. not stated · [apply](https://apply.careers.hsbc.com/job/Bangalore-Business-Analyst-KA-560103/1379510257/)
 - **CA Industrial Trainee** · Mumbai · fresher · full-time · [apply](https://portal.careers.hsbc.com/careers/job/563774612933221)
-- **Client Relationship Management - Apprentice (12 Months)** · Mumbai, Gurugram · fresher · full-time · [apply](https://apply.careers.hsbc.com/job/Mumbai-Client-Relationship-Management-Apprentice-%2812-Months%29-MH-400001/1379102657/) · 2 openings, all on the web page
-- **Client Relationship Management Apprentice (12 Months)** · Gurugram, Bengaluru · fresher · full-time · [apply](https://apply.careers.hsbc.com/job/Gurugram-Client-Relationship-Management-Apprentice-%2812-Months%29-HR-122003/1379089257/) · 3 openings, all on the web page
-- **Client Relationship Support (Apprentice - 12 Months)** · Mumbai, Gurugram · fresher · full-time · [apply](https://apply.careers.hsbc.com/job/Mumbai-Client-Relationship-Support-%28Apprentice-12-Months%29-MH-400001/1380655757/) · 2 openings, all on the web page
-- **Client Relationship Support (Apprentice-12 Months)** · Mumbai · fresher · full-time · [apply](https://apply.careers.hsbc.com/job/Mumbai-Client-Relationship-Support-%28Apprentice-12-Months%29-MH-400001/1378604857/)
-- **Credit Support Apprentice (Apprentice-12 Months)** · Ahmedabad · fresher · full-time · [apply](https://apply.careers.hsbc.com/job/Ahmedabad-Credit-Support-Apprentice-%28Apprentice-12-Months%29-GJ-380006/1378167457/)
+- **Client Relationship Support (Apprentice - 12 Months)** · Gurugram · fresher · full-time · [apply](https://apply.careers.hsbc.com/job/Gurugram-Client-Relationship-Support-%28Apprentice-12-Months%29-HR-122003/1380663857/)
 
 **IBM India Software Labs**
-- **Application Consultant-Site Reliability** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=142569)
+- **Application Consultant-AWS Cloud Migration** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=149959) · 2 openings, all on the web page
 - **Application Developer- Cloud FullStack** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=137846)
 - **Application Developer-AWS Cloud FullStack** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=140310)
 - **Application Developer-Azure Cloud FullStack** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=141344)
-- **Application Developer-Cloud FullStack** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=145460) · 4 openings, all on the web page
+- **Application Developer-Cloud FullStack** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=147482) · 5 openings, all on the web page
 - **Application Developer-Cloud Integration** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=143931)
+- **Application Developer-EAI** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=142759)
 - **Application Developer-Google Cloud FullStack** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=145704) · 2 openings, all on the web page
 - **Application Developer-IBM Integration** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=137289)
-- **Application Developer-Mainframe Modernization** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=142884)
-- **Application Developer-Microsoft Cloud** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=146573)
-- …and 32 more from IBM India Software Labs in `open.md` and on the web page
+- **Application Developer-IT Automation** · Place not stated · exp. not stated · [apply](https://careers.ibm.com/careers/JobDetail?jobId=142129)
+- …and 46 more from IBM India Software Labs in `open.md` and on the web page
 
 **IDFC First Bank**
 - **Analyst - Business Excellence** · Mumbai · exp. not stated · [apply](https://careers.idfcfirst.bank.in/in/en/job/IFBAINP239685ENIN)
@@ -326,12 +373,13 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Data Scientist** · Mumbai, Hyderabad · exp. not stated · [apply](https://careers.jio.com/frmjobdescription.aspx?JBTITLE=iK5HTU++KxH+PH8p1vk/Tg==&jbID=M3jh2oO2WQnAY33ufKfDnQ==&funcCode=am1AraTXtX4/W/EJK6dzzw==) · 2 openings, all on the web page
 - **Engineer SRE** · Mumbai · exp. not stated · [apply](https://careers.jio.com/frmjobdescription.aspx?JBTITLE=w15j8ZOYpsDikad5XNzbNg==&jbID=tgmxyXMIiKc0Rs/qe8sjjQ==&funcCode=am1AraTXtX4/W/EJK6dzzw==) · 2 openings, all on the web page
 - **SME Network Cloud** · Mumbai · exp. not stated · [apply](https://careers.jio.com/frmjobdescription.aspx?JBTITLE=f/X2BTK8v1R8l5pDcUoAsQ==&jbID=lFRoOUxdDrcFQn0o6MpP3w==&funcCode=tBOU2f2ubJIKJJaEorlljoC0jBhJb9cLpWXiiP5HyBU=)
+- **Software Development Engineer** · Mumbai · exp. not stated · [apply](https://careers.jio.com/frmjobdescription.aspx?JBTITLE=SwgyKmUBlAzB7vgqVVy/YQ==&jbID=zogZXdJ4pRnAyjWyOrYaeA==&funcCode=am1AraTXtX4/W/EJK6dzzw==)
 - **Software Development Engineer II** · Mumbai · exp. not stated · [apply](https://careers.jio.com/frmjobdescription.aspx?JBTITLE=5MCQPqT1d7/4OjXEit+UrQ==&jbID=qq9yii3tnRwIfpcQ77Oc/w==&funcCode=am1AraTXtX4/W/EJK6dzzw==) · 5 openings, all on the web page
 
 **JPMorgan Chase**
 - **Advisor Support - Private Bank - Associate** · Bengaluru · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819140)
 - **Asset Management - Request for Proposal - Associate** · Mumbai · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815101)
-- **Associate - Financial Planning and Analysis** · Bengaluru · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819432)
+- **Associate - Data Scientist** · Mumbai · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819436)
 - **Associate Client Support** · Mumbai · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818275)
 - **AWM Credit Risk Associate** · Mumbai · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816591)
 - **Client Data** · Hyderabad · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776626)
@@ -339,13 +387,14 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Compliance Disclosure of Interest Data Analyst** · Hyderabad · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794554)
 - **Credit Support Specialist** · Bengaluru · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817317) · 3 openings, all on the web page
 - **Fund Servicing Associate** · Bengaluru · exp. not stated · [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818281)
-- …and 17 more from JPMorgan Chase in `open.md` and on the web page
+- …and 16 more from JPMorgan Chase in `open.md` and on the web page
 
 **Juspay**
 - **L1 Support** · Bengaluru, Mumbai · 1+ yrs · [apply](https://joinus.juspay.in/?jobId=LS01) · 2 openings, all on the web page
 - **Product Solution Engineer** · Mumbai · 1+ yrs · [apply](https://joinus.juspay.in/?jobId=PSE03)
 
 **Lowe's**
+- **Analyst, Customer Insights** · Bengaluru · exp. not stated · [apply](https://talent.lowes.com/in/en/job/LOWEUSJR02652511EXTERNALENIN)
 - **Engineer, Information Security\_Java\_Springboot\_Microservices** · Bengaluru · exp. not stated · [apply](https://talent.lowes.com/in/en/job/LOWEUSJR02685691EXTERNALENIN)
 - **Software Engineer\_Java\_Springboot\_Microservices\_Kafka** · Bengaluru · exp. not stated · [apply](https://talent.lowes.com/in/en/job/LOWEUSJR02611378EXTERNALENIN)
 
@@ -358,6 +407,9 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Software Engineer 2** · Hyderabad · exp. not stated · [apply](https://apply.careers.microsoft.com/careers/job/1970393556919643)
 - **Software Engineering IC4** · Bengaluru · exp. not stated · [apply](https://apply.careers.microsoft.com/careers/job/1970393557138194)
 - **Solution Area Specialists AI WF** · Bengaluru · exp. not stated · [apply](https://apply.careers.microsoft.com/careers/job/1970393557131716)
+
+**Morgan Stanley**
+- **Business Risk Regulations, US Banks, Analyst, Wealth Management** · Mumbai · 1+ yrs · [apply](https://morganstanley.eightfold.ai/careers/job/549802083245-business-risk-regulations-us-banks-analyst-wealth-management-mumbai-maharashtra-india?domain=morganstanley.com)
 
 **NetApp**
 - **AI Analyst** · Bengaluru · exp. not stated · [apply](https://jobs.netapp.com/job/Bangalore%2C-Karnataka-AI-Analyst/1414609200/) · 2 openings, all on the web page
@@ -377,7 +429,14 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Systems Reliability Engineer II** · Place not stated · exp. not stated · [apply](https://careers.nutanix.com/en/jobs/33282/systems-reliability-engineer-ii/)
 
 **Optum (UnitedHealth Group)**
+- **AI or ML Engineer** · Hyderabad, Bengaluru · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/hyderabad/ai-or-ml-engineer/34088/104451018768) · 2 openings, all on the web page
+- **Associate AI or ML Engineer** · Noida · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/noida/associate-ai-or-ml-engineer/34088/102269913584)
 - **Associate Patient Care Coordinator** · Place not stated · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/mount-kisco/associate-patient-care-coordinator/34088/105016408640)
+- **Data Engineering Consultant** · Hyderabad · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/hyderabad/data-engineering-consultant/34088/104906142608)
+- **DevOps Engineer** · Bengaluru · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/bengaluru/devops-engineer/34088/104363049808)
+- **Forward Deployed Engineer - FDE** · Gurugram · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/gurgaon/forward-deployed-engineer-fde/34088/105153472640)
+- **I O Engineering Consultant** · Hyderabad · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/hyderabad/i-o-engineering-consultant/34088/104701304048)
+- **Software Engineer - Application Support** · Gurugram · exp. not stated · [apply](https://careers.unitedhealthgroup.com/job/gurgaon/software-engineer-application-support/34088/104922413248)
 
 **Oracle (OCI, Oracle Health)**
 - **Core Infrastructure Engineer 2** · Bengaluru · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349631)
@@ -420,7 +479,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Diffusion Equipment Engineer** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Experienced-Diffusion-Chamber-Equipment-Engineer_R121873?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
 - **Diffusion/Implant RTP and DPN Equipment Engineer** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Diffusion-Implant-RTP-and-DPN-Equipment-Engineer_R122696?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
 - **Engineer, Site Reliability Engineering** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineer--Site-Reliability-Engineering_R123070?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
-- **Engineering Supervisor** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineering-Supervisor_R123139?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
+- **Engineering Supervisor (Night Shift)** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineering-Supervisor_R123139?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
 - **Implant Equipment Engineer** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Experienced-Implant-Equipment-Engineer_R120814?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
 - **Metal Equipment Engineer** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Metal-Equipment-Engineer_R123071?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
 - **Photo Reticle Equipment and Operations Engineer** · Place not stated · exp. not stated · [apply](https://semiconductor.samsung.com/content/semiconductor/global/about-us/careers/job-detail.html?pageUrl=https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Photo-Reticle-Equipment-and-Operations-Engineer_R122328-1?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b&region=us)
@@ -428,9 +487,13 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **SAP Labs India**
 - **Java Full Stack Developer** · Bengaluru · exp. not stated · [apply](https://careers.sap.com/job/Bangalore-Java-Full-Stack-Developer-560066/1468802633/)
+- **Platform Engineering Expert** · Bengaluru · exp. not stated · [apply](https://careers.sap.com/job/Bangalore-Platform-Engineering-Expert-560066/1469418333/)
+
+**Sarvam AI**
+- **Customer Experience Intern** · Bengaluru · fresher · internship · [apply](https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e)
 
 **Siemens EDA**
-- **Part Time Working Student (Global Customer Care Department)** · Place not stated · exp. not stated · [apply](https://jobs.siemens.com/en_US/externaljobs/JobDetail/534093)
+- **Solution Engineer - Tender Engineer for Substation PAC** · Pune · exp. not stated · [apply](https://jobs.siemens.com/en_US/externaljobs/JobDetail/534162)
 
 **Siemens Healthineers**
 - **Product Owner (Data Domain)** · Bengaluru · exp. not stated · [apply](https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP101896EXTERNALENGLOBAL)
@@ -453,6 +516,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Labor Planning and Optimization Analyst** · Bengaluru · exp. not stated · [apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Labor-Planning-and-Optimization-Analyst_R0000483939)
 
 **Texas Instruments**
+- **Applications Engineer** · Bengaluru · exp. not stated · [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021061)
 - **Test Engineer** · Bengaluru · exp. not stated · [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021009)
 
 **Uber**
@@ -478,14 +542,14 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 ---
 
-### Tier B · 450 roles from 99 companies
+### Tier B · 491 roles from 102 companies
 
 **ABB**
 - **Accounting and Reporting Analyst** · Bengaluru · exp. not stated · [apply](https://careers.abb/global/en/job/ABB1GLOBALJR00056790EXTERNALENGLOBAL) · 2 openings, all on the web page
 - **Associate Project Engineer** · Bengaluru · exp. not stated · [apply](https://careers.abb/global/en/job/ABB1GLOBALJR00055784EXTERNALENGLOBAL)
 - **Design Engineer (SCADA)** · Vadodara · exp. not stated · [apply](https://careers.abb/global/en/job/ABB1GLOBALJR00057331EXTERNALENGLOBAL) · 2 openings, all on the web page
-- **Lab Engineer- Flow products** · Bengaluru · exp. not stated · [apply](https://careers.abb/global/en/job/ABB1GLOBALJR00051521EXTERNALENGLOBAL)
 - **Pricing Data Analyst** · Bengaluru · exp. not stated · [apply](https://careers.abb/global/en/job/ABB1GLOBALJR00056182EXTERNALENGLOBAL)
+- **Production Supervisor** · Nashik · exp. not stated · [apply](https://careers.abb/global/en/job/ABB1GLOBALJR00057188EXTERNALENGLOBAL)
 - **TESTING ENGINEER** · Nashik · exp. not stated · [apply](https://careers.abb/global/en/job/ABB1GLOBALJR00055808EXTERNALENGLOBAL)
 
 **Amadeus**
@@ -509,38 +573,46 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **SDE 2 Backend** · Bengaluru · exp. not stated · [apply](https://angelone.mynexthire.com/employer/jobs?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOiI3NDAzIiwicmVxdWVzdGVyIjp7ImlkIjoiIiwiY29kZSI6IiIsIm5hbWUiOiIifSwicGFnZSI6ImNhcmVlcnMiLCJidWZpbHRlciI6LTEsImN1c3RvbUZpZWxkcyI6W119)
 - **SDE 3-Backend** · Bengaluru · exp. not stated · [apply](https://angelone.mynexthire.com/employer/jobs?src=careers&p=eyJwYWdlVHlwZSI6ImpkIiwiY3ZTb3VyY2UiOiJjYXJlZXJzIiwicmVxSWQiOiI3NDIxIiwicmVxdWVzdGVyIjp7ImlkIjoiIiwiY29kZSI6IiIsIm5hbWUiOiIifSwicGFnZSI6ImNhcmVlcnMiLCJidWZpbHRlciI6LTEsImN1c3RvbUZpZWxkcyI6W119)
 
+**ANZ**
+- **Associate - Financial Crime Risk Oversight (Institutional Banking)** · Bengaluru · exp. not stated · [apply](https://careers.anz.com/job/Bengaluru-Associate-Financial-Crime-Risk-Oversight-%28Institutional-Banking%29/1372086366/)
+- **Technical Analyst (SmartCOMM / Exstream / Quadient)** · Bengaluru · exp. not stated · [apply](https://careers.anz.com/job/Bengaluru-Technical-Analyst-%28SmartCOMM-Exstream-Quadient%29/1366916966/)
+
 **Aptiv**
 - **Member of Technical Staff – NextGen RTOS V&V Testing** · Karnataka · exp. not stated · [apply](https://www.aptiv.com/en/jobs/search/open-positions/J000703962)
 
 **AT&T**
 - **Specialist Quality Engineering - Wi-Fi, Networking, and Automation** · Hyderabad · exp. not stated · [apply](https://www.att.jobs/job/hyderabad/specialist-quality-engineering-wi-fi-networking-and-automation/117/104590448688)
 
+**Bank of America**
+- **Software Engineer, Global Markets Technology** · Place not stated · exp. not stated · [apply](https://careers.bankofamerica.com/en-us/job-detail/26047278/software-engineer-global-markets-technology-tokyo-japan)
+
 **Barclays**
 - **.Net Developer** · Pune · exp. not stated · [apply](https://search.jobs.barclays/job/pune/net-developer/13015/103779995568)
-- **AI & Automation Engineer** · Pune · exp. not stated · [apply](https://search.jobs.barclays/job/pune/ai-and-automation-engineer/13015/99661801168)
+- **Analyst - Reporting & Insights** · Gurugram · exp. not stated · [apply](https://search.jobs.barclays/job/gurugram/analyst-reporting-and-insights/13015/104727837568)
 - **API Software Engineer - AVP** · Bengaluru · exp. not stated · [apply](https://search.jobs.barclays/job/bengaluru/api-software-engineer-avp/13015/102293927296)
+- **AVP - Information Technology Sourcing** · Noida · exp. not stated · [apply](https://search.jobs.barclays/job/noida/avp-information-technology-sourcing/13015/94524497664)
 - **Capital Engineer** · Pune · exp. not stated · [apply](https://search.jobs.barclays/job/pune/capital-engineer/13015/98800931648)
 - **Customer Journey Labs Software Engineer - AVP** · Bengaluru · exp. not stated · [apply](https://search.jobs.barclays/job/bengaluru/customer-journey-labs-software-engineer-avp/13015/102040060672)
 - **Data Analyst** · Gurugram · exp. not stated · [apply](https://search.jobs.barclays/job/gurugram/data-analyst/13015/97432369280)
 - **Data Engineer** · Pune · exp. not stated · [apply](https://search.jobs.barclays/job/pune/data-engineer/13015/101573461360)
 - **Full Stack Engineer** · Pune · exp. not stated · [apply](https://search.jobs.barclays/job/pune/full-stack-engineer/13015/99719469536)
 - **Network Engineering CORE** · Pune · exp. not stated · [apply](https://search.jobs.barclays/job/pune/network-engineering-core/13015/101746738560)
-- **Quantitative Analyst AVP - Treasury** · Mumbai · exp. not stated · [apply](https://search.jobs.barclays/job/mumbai/quantitative-analyst-avp-treasury/13015/87773097216)
-- …and 11 more from Barclays in `open.md` and on the web page
+- …and 12 more from Barclays in `open.md` and on the web page
 
 **BlackRock**
-- **Algo Engineer (Software Engineer), Municipals (PMG), Analyst** · Gurugram · exp. not stated · [apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Algo-Engineer--Software-Engineer---Municipals--PMG---Analyst_R267637)
+- **Algo Engineer (Software Engineer), Municipals (PMG), Analyst** · Gurugram · exp. not stated · [apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Algo-Engineer--Software-Engineer---Municipals--PMG---Analyst_R267637) · 2 openings, all on the web page
 - **Application Engineer, Associate** · Place not stated · exp. not stated · [apply](https://careers.blackrock.com/job/edinburgh/application-engineer-associate/45831/104032989728)
 - **Associate, ACB Business Management** · Place not stated · exp. not stated · [apply](https://careers.blackrock.com/job/mexico-city/associate-acb-business-management/45831/104947545648)
 - **Associate, AI Model Validation** · Gurugram · exp. not stated · [apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Associate--AI-Model-Validation_R267351)
 - **Cash Management, Private Financing Solutions (PFS), Associate** · Mumbai · exp. not stated · [apply](https://careers.blackrock.com/job/mumbai/cash-management-private-financing-solutions-pfs-associate/45831/104963655200) · 2 openings, all on the web page
 - **Fund Accounting, Aladdin Data, Associate** · Bengaluru · exp. not stated · [apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483)
-- **Platform Engineer (Software Engineer), Municipals, Analyst** · Gurugram · exp. not stated · [apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Platform-Engineer--Software-Engineer---Municipals---Analyst_R267635)
+- **Platform Engineer (Software Engineer), Municipals, Analyst** · Gurugram · exp. not stated · [apply](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Platform-Engineer--Software-Engineer---Municipals---Analyst_R267635) · 2 openings, all on the web page
 - **Software Engineer, Identity Engineering, Associate** · Place not stated · exp. not stated · [apply](https://careers.blackrock.com/job/edinburgh/software-engineer-identity-engineering-associate/45831/102651163504)
 
 **Blue Yonder**
 - **IN-Associate Executive Facilities - BYDS** · Pune · exp. not stated · [apply](https://careers.blueyonder.com/us/en/job/BYPBYXUS264115EXTERNALENUS)
 - **Software Engineer** · Hyderabad · exp. not stated · [apply](https://careers.blueyonder.com/us/en/job/BYPBYXUS263944EXTERNALENUS)
+- **Technical Consultant - Cloud (Application Support, Monitoring,OMS)** · Bengaluru · exp. not stated · [apply](https://careers.blueyonder.com/us/en/job/BYPBYXUS264164EXTERNALENUS)
 - **Technical Consultant Int - Application support(OMS)** · Coimbatore · exp. not stated · [apply](https://careers.blueyonder.com/us/en/job/BYPBYXUS263649EXTERNALENUS)
 
 **BMC Software**
@@ -551,6 +623,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Java Developer** · Bengaluru · exp. not stated · [apply](https://jobs.bmc.com/Careers/JobDetail/Sr-Product-Developer-India/47162)
 - **Platform Systems Admin** · Pune · exp. not stated · [apply](https://jobs.bmc.com/Careers/JobDetail/Sr-Platform-Systems-Admin-India/47397)
 - **Product Application Security Engineer** · Pune · exp. not stated · [apply](https://jobs.bmc.com/Careers/JobDetail/Product-Developer-III-India/47840)
+- **Sourcing Analyst** · Pune · exp. not stated · [apply](https://jobs.bmc.com/Careers/JobDetail/Staff-Sourcing-Analyst-India/47736)
 
 **BMW TechWorks India**
 - **Analyst - Seat haptics simulation/Electromagnetics** · Bengaluru · 2+ yrs · [apply](https://careers-bmwtechworks.peoplestrong.com/job/detail/BTWI_A-SH_1965699)
@@ -560,15 +633,16 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **AWS SaaS Dev\_Java\_6 to 9yrs\_RA** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168459854)
 - **BGSW\_2026\_SME\_SD\_Consultant** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168721378)
 - **BGSW\_SAP\_Controlling\_Consultant** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000169000548)
-- **Calibration Engineer - ADAS Application** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168042998) · 10 openings, all on the web page
 - **eAxle System engineer\_Performance** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168448311)
 - **eAxle System engineer\_Thermal system** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168425883)
 - **eAxle validation engineer** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168439055) · 3 openings, all on the web page
 - **IN\_Bosch Rexroth India\_Engineer / Executive – Design** · Sanand · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168188179)
 - **MES Application Engineer-ECF2** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168461099)
-- …and 3 more from Bosch (BGSW) in `open.md` and on the web page
+- **PMO Support\_EDC1** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168217289)
+- …and 2 more from Bosch (BGSW) in `open.md` and on the web page
 
 **Boston Scientific**
+- **Analyst II, ATR** · Gurugram · exp. not stated · [apply](https://jobs.bostonscientific.com/job/Gurgaon-Analyst-II%2C-ATR-HR/1457455500/)
 - **Engineer II, Design** · Pune · exp. not stated · [apply](https://jobs.bostonscientific.com/job/Pune-Engineer-II%2C-Design-MH/1459451200/)
 
 **Bristol Myers Squibb**
@@ -584,7 +658,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Cargill**
 - **Analyst, RMG TPC** · Bengaluru · exp. not stated · [apply](https://jobs.cargill.com/job/Bangalore-Analyst%2C-RMG-TPC-Karn-560087/1380901857/)
-- **Application Developer** · Bengaluru · exp. not stated · [apply](https://jobs.cargill.com/job/Bangalore-Application-Developer-Karn-560087/1365177757/)
+- **Application Developer** · Bengaluru · exp. not stated · [apply](https://jobs.cargill.com/job/Bangalore-Application-Developer-Karn-560087/1365177757/) · 2 openings, all on the web page
 - **Associate** · Pune · exp. not stated · [apply](https://jobs.cargill.com/job/Pune-Associate-Maha-411014/1381003057/)
 - **Associate Consultant, Infrastructure and Operations** · Bengaluru · exp. not stated · [apply](https://jobs.cargill.com/job/Bangalore-Associate-Consultant%2C-Infrastructure-and-Operations-Karn-560087/1380732257/)
 - **Consultant, Data Analytics & Reporting - Ag & Trading** · Bengaluru · exp. not stated · [apply](https://jobs.cargill.com/job/Bangalore-Consultant%2C-Data-Analytics-&-Reporting-Ag-&-Trading-Karn-560087/1380997057/)
@@ -608,42 +682,50 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Cloud Engineer - Infrastructure as Code** · Bengaluru · exp. not stated · [apply](https://careers.chevron.com/job/bengaluru/cloud-engineer-infrastructure-as-code/38138/88812826288)
 
 **Chubb**
+- **Software Engineer** · Bengaluru · exp. not stated · [apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39800)
 - **Software Engineer - DevSecOps** · Bengaluru · exp. not stated · [apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37463)
 
 **Citi**
+- **Cheque Returns Processing Specialist C04** · Pune · 1+ yrs · [apply](https://citi.eightfold.ai/careers/job/859039376331-cheque-returns-processing-specialist-c04-pune-mah%C4%81r%C4%81shtra-india?domain=citi.com)
 - **Application Development Intermediate Programmer Analyst\_ Linux/ Unix, Spark, AWS** · Chennai · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Application-Development-Intermediate-Programmer-Analyst--Linux--Unix--Spark--AWS_261003372)
 - **Application Support Analyst** · Pune · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Support-Analyst_261011995)
 - **Application Support Engineer** · Pune · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Support-Engineer_261014528) · 3 openings, all on the web page
 - **Applications Development Programmer Analyst** · Pune · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Applications-Development-Programmer-Analyst_26996851)
 - **AVP, Business Analyst & Change Specialist – Wealth Regulatory Reporting Operations** · Pune · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/AVP--Business-Analyst---Change-Specialist---Wealth-Regulatory-Reporting-Operations_261015812-1)
+- **Big Data Engineer** · Chennai · exp. not stated · [apply](https://citi.eightfold.ai/careers/job/859039326141-big-data-engineer-chennai-tamil-n%C4%81du-india?domain=citi.com)
 - **Bigdata Spark Developer** · Pune · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Bigdata-Spark-Developer_26998653)
 - **Cash and Trade Proc Analyst** · Mumbai · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Cash-and-Trade-Proc-Analyst_261018383)
 - **Cash and Trade Proc Analyst 1 - C09 - MUMBAI** · Mumbai · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/Cash-and-Trade-Proc-Analyst-1---C09---MUMBAI_261016016-1)
-- **Credit Portfolio Analytics - Existing Customer Management - Analyst I** · Gurugram · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Gurgaon-Haryana-India/Credit-Portfolio-Analytics---Existing-Customer-Management---Analyst-I_261017787)
-- **India Apprenticeship Program - Commercial Banking** · Mumbai · exp. not stated · [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mumbai-Maharashtra-India/India-Apprenticeship-Program---Commercial-Banking_26992827)
-- …and 19 more from Citi in `open.md` and on the web page
+- …and 22 more from Citi in `open.md` and on the web page
 
 **Cognizant**
 - **Deskside Support - White Glove** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/00071749271/deskside-support-white-glove/) · 2 openings, all on the web page
+- **Front Line Support (FLS) Engineer - DeltaV** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/00071268881/front-line-support-fls-engineer-deltav/)
+- **Life Sciences - Solutions & BD** · Mumbai · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/00071832442/life-sciences-solutions-bd/) · 3 openings, all on the web page
 - **Network Operations Engineer** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/47361/network-operations-engineer/)
+- **System Specialist - Tier II (Developer Solutions)** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/47709/system-specialist-tier-ii-developer-solutions/)
 
 **Comcast**
-- **Development Engineer 4** · Chennai · exp. not stated · [apply](https://jobs.comcast.com/job/chennai/development-engineer-4/45483/101987607072) · 2 openings, all on the web page
+- **Development Engineer 4** · Chennai · exp. not stated · [apply](https://jobs.comcast.com/job/chennai/development-engineer-4/45483/101987607072) · 3 openings, all on the web page
 - **Python Development Engineer 3** · Chennai · exp. not stated · [apply](https://jobs.comcast.com/job/chennai/python-development-engineer-3/45483/104752310656)
 
 **CyberArk**
 - **Distinguished Security Researcher (Cortex)** · Place not stated · exp. not stated · [apply](https://jobs.paloaltonetworks.com/en/job/tel-aviv/distinguished-security-researcher-cortex/47263/105016746144)
 - **Domain Consultant 2** · Place not stated · exp. not stated · [apply](https://jobs.paloaltonetworks.com/en/job/chiyoda/domain-consultant-2/47263/99430671696)
+- **Transformation Success Engineer (DevSecOps)** · Bengaluru · exp. not stated · [apply](https://jobs.paloaltonetworks.com/en/job/bengaluru/transformation-success-engineer-devsecops/47263/104290109168) · 2 openings, all on the web page
 
 **DBS Tech India**
 - **Associate, Specialist, Credit Analysis - Digital Economy Group, Corporate Banking** · Bengaluru · exp. not stated · [apply](https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Bangalore/Associate--Specialist--Credit-Analysis---Digital-Economy-Group--Corporate-Banking_WD92073)
 
 **Dell Technologies**
+- **Advisor, Data Engineering** · Gurugram · exp. not stated · [apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303528)
 - **Advisor, Data Science** · Gurugram · exp. not stated · [apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303453)
 - **Consultant, Data Science** · Gurugram · exp. not stated · [apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/303527)
+- **Oracle Database Automation Engineer** · Bengaluru · exp. not stated · [apply](https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/297386)
 
 **eBay**
 - **AI Engineer - AI & Automation** · Bengaluru · exp. not stated · [apply](https://jobs.ebayinc.com/us/en/job/R0078098/ai-engineer-ai-automation)
+- **MTS2 - Platform Security** · Bengaluru · exp. not stated · [apply](https://jobs.ebayinc.com/us/en/job/R0077831/mts2-platform-security)
 
 **Edwards Lifesciences**
 - **ServiceNow Developer, IT** · Pune · exp. not stated · [apply](https://edwards.wd5.myworkdayjobs.com/en-US/EdwardsCareers/job/India-Pune/ServiceNow-Developer--IT_Req-49959)
@@ -657,6 +739,9 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **eLitmus**
 - **Associate Consultant** · Bengaluru · exp. not stated · [apply](https://www.elitmus.com/jobs/33159)
 - **Software Developer/Associate consultant** · Bengaluru · exp. not stated · [apply](https://www.elitmus.com/jobs/33259)
+
+**Experian**
+- **Collections Analyst 1** · Hyderabad · exp. not stated · [apply](https://jobs.smartrecruiters.com/experian/744000169108599) · 5 openings, all on the web page
 
 **ExxonMobil**
 - **2027INH - Full Stack Web Developer(ASP.NET,C#)** · Bengaluru · exp. not stated · [apply](https://jobs.exxonmobil.com/ExxonMobil/job/Bangalore-2027INH-Full-Stack-Web-Developer%28ASP_NET%2CC%29-KA-560066/1460219300/)
@@ -681,14 +766,18 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **FIS**
 - **Analyst II(Product/Application Support) EMEA Hours** · Pune · exp. not stated · [apply](https://careers.fisglobal.com/us/en/job/FIGLUSJR0311599EXTERNAL)
 - **Associate II, Client Contact** · Gurugram · exp. not stated · [apply](https://careers.fisglobal.com/us/en/job/FIGLUSJR0310044EXTERNAL)
+- **Associate II, Securities Operations (German Speaker)** · Pune · exp. not stated · [apply](https://careers.fisglobal.com/us/en/job/FIGLUSJR0310255EXTERNAL)
 
 **Fiserv**
 - **Professional, Application Support(Kafka/Spark, Java)** · Pune · exp. not stated · [apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10408916EXTERNALENUS)
+- **Specialist, Software Development Engineering** · Noida · exp. not stated · [apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10408573EXTERNALENUS)
+- **Specialist, Technical Professional Services** · Noida · exp. not stated · [apply](https://careers.fiserv.com/us/en/job/FFFYJUSR10409158EXTERNALENUS)
 
 **Franklin Templeton**
 - **Junior Finance Analyst** · Hyderabad · exp. not stated · [apply](https://careers.franklintempleton.com/us/en/job/FTGFTMUS870746EXTERNALENUS)
 
 **GE Aerospace**
+- **Deputy Engineer - shop support** · Pune · exp. not stated · [apply](https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5041228EXTERNALENGLOBAL)
 - **PhD Intern - Thermal System Design Engineer** · Bengaluru · fresher · internship · [apply](https://careers.geaerospace.com/global/en/job/GAOGAYGLOBALR5044897EXTERNALENGLOBAL)
 
 **GE Vernova**
@@ -702,7 +791,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Research Scientist - Machine Learning** · Bengaluru · exp. not stated · [apply](https://careers.gevernova.com/research-scientist-machine-learning/job/R5061893) · 2 openings, all on the web page
 - **Responsable de la transformation IA (F/H)/ AI Transformation Leader (F/M)** · Noida · exp. not stated · [apply](https://careers.gevernova.com/responsable-de-la-transformation-ia-f-h-ai-transformation-leader-f-m/job/R5062652)
 - **Scada UI / UX Developer** · Hyderabad · exp. not stated · [apply](https://careers.gevernova.com/scada-ui-ux-developer/job/R5058928)
-- …and 10 more from GE Vernova in `open.md` and on the web page
+- …and 11 more from GE Vernova in `open.md` and on the web page
 
 **GSK**
 - **Engineer II, Full Stack Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/us/en/job/GHVGPAGB453069EXTERNALENUS)
@@ -731,11 +820,15 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Business Systems Analyst - SAP Quality** · Bengaluru · exp. not stated · [apply](https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/India---Bengaluru---Manyata/Business-Systems-Analyst---SAP-Quality_43892-JOB)
 
 **Infor**
+- **Business Analyst, Associate (Salesforce)** · Hyderabad · exp. not stated · [apply](https://careers.infor.com/en/postings/bab07cb6-c776-4567-966b-55d8911f410b)
 - **Information Developer, Associate(1-2 Yrs)** · Hyderabad · exp. not stated · [apply](https://careers.infor.com/en/postings/40b4569e-6fc3-4258-a684-f50887dfecb1)
+- **Software Engineer(3-5Yrs)** · Hyderabad · exp. not stated · [apply](https://careers.infor.com/en/postings/60804395-944f-45bf-a301-ccfdf8065218)
+- **Product Support Analyst** · Bengaluru · 2+ yrs · [apply](https://careers.infor.com/en/postings/41894551-a405-40f3-b29d-65d073acae96)
 
 **ixigo**
 - **Growth Engineer (Full stack)** · Gurugram · exp. not stated · [apply](https://jobs.smartrecruiters.com/ixigo/744000168853789)
 - **Product Analyst** · Delhi · exp. not stated · [apply](https://jobs.smartrecruiters.com/ixigo/744000168266110)
+- **Product Analyst - Intern** · Gurugram · fresher · internship · [apply](https://jobs.smartrecruiters.com/ixigo/744000169097389)
 
 **Jefferies**
 - **Associate - Fullstack Developer - Risk Tech** · Pune · exp. not stated · [apply](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5222)
@@ -755,7 +848,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Johnson & Johnson (J&J Technology)**
 - **CQ Analyst / Exp Asst Quality Systems** · Place not stated · exp. not stated · [apply](https://www.careers.jnj.com/en/jobs/r-112692/cq-analyst-exp-asst-quality-systems/)
-- **Intern, Orthopedics** · Place not stated · fresher · internship · [apply](https://www.careers.jnj.com/en/jobs/r-117521/intern-orthopedics/) · 11 openings, all on the web page
+- **Intern, Orthopedics** · Place not stated · fresher · internship · [apply](https://www.careers.jnj.com/en/jobs/r-117521/intern-orthopedics/) · 9 openings, all on the web page
 - **Principle Scientist Clin Pharm** · Place not stated · exp. not stated · [apply](https://www.careers.jnj.com/en/jobs/r-117660/principle-scientist-clin-pharm/)
 
 **KLA**
@@ -771,6 +864,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Werkstudent (m/w/d) - IT Digital Retail & Beauty Tech ab April 2027** · Place not stated · exp. not stated · [apply](https://careers.loreal.com/en/job/dusseldorf/werkstudent-m-w-d-it-digital-retail-and-beauty-tech-ab-april-2027/3456/47689336192)
 
 **Lenovo**
+- **\[LPS\] IT Security Officer - SecOps** · Place not stated · exp. not stated · [apply](https://jobs.lenovo.com/en_US/careers/JobDetail/Parent-Evergreen-IT-Security-Officer-SecOps/85306)
 - **AI Wearable Audio Engineer** · Place not stated · exp. not stated · [apply](https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Wearable-Audio-Engineer/85209)
 - **AI影视制作智能体产品经理** · Place not stated · exp. not stated · [apply](https://jobs.lenovo.com/en_US/careers/JobDetail/Parent-Evergreen-AI/85282)
 - **Assistant Service Delivery Engineer** · Place not stated · exp. not stated · [apply](https://jobs.lenovo.com/en_US/careers/JobDetail/Assistant-Service-Delivery-Engineer/85286)
@@ -806,6 +900,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Mercedes-Benz R&D India**
 - **AI Engineer** · Bengaluru · exp. not stated · [apply](https://tas-daimler.taleo.net/careersection/ex/jobdetail.ftl?job=MER0004BXV&lang=en)
+- **SAP MM Consultant** · Bengaluru · exp. not stated · [apply](https://tas-daimler.taleo.net/careersection/ex/jobdetail.ftl?job=MER0003ZHG&lang=en)
 - **VAN EE Development Engineer** · Bengaluru · exp. not stated · [apply](https://tas-daimler.taleo.net/careersection/ex/jobdetail.ftl?job=MER0004BOD&lang=en) · 2 openings, all on the web page
 
 **Micron**
@@ -814,7 +909,9 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Moody's**
 - **Associate - Corporate Development, Integration Management Office** · Place not stated · exp. not stated · [apply](https://careers.moodys.com/en/job/new-york/associate-corporate-development-integration-management-office/49841/102176542656)
 - **Asst Dir-QA Engineer** · Bengaluru · exp. not stated · [apply](https://careers.moodys.com/en/job/bengaluru/asst-dir-qa-engineer/49841/103984516864)
+- **Data Management Specialist** · Gurugram · exp. not stated · [apply](https://careers.moodys.com/en/job/gurugram/data-management-specialist/49841/104070265008)
 - **Software Engineer** · Bengaluru · exp. not stated · [apply](https://careers.moodys.com/en/job/bengaluru/software-engineer/49841/97729536016)
+- **Intermediate Auditor** · Gurugram · 2+ yrs · [apply](https://careers.moodys.com/en/job/gurugram/intermediate-auditor/49841/103764574912)
 
 **MSCI**
 - **Accounts Receivable Associate** · Place not stated · exp. not stated · [apply](https://careers.msci.com/job/finance-tax-accounting/monterrey/accounts-receivable-associate/2026-6032)
@@ -827,15 +924,17 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **MSD (Merck & Co.)**
 - **Assoc. Specialist, Forward Deployment Engineer** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR432138ENGB)
+- **Associate Specialist, Veeva Developer** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR431314ENGB)
 - **Spclst , Infrastructure Engineering** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR427026ENGB)
-- **Specialist, AI Engineering** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR407904ENGB)
 - **Specialist, Application Packaging & Deployment** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR431798ENGB)
 - **Specialist, Cybersecurity Engineering** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR418366ENGB)
+- **Specialist, Databricks Platform Engineer** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR420891ENGB)
 - **Specialist, ServiceNow Platform Support Engineer - Security & Compliance Workflows** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR430707ENGB)
 - **Specialist, Technology Compliance** · Hyderabad · exp. not stated · [apply](https://jobs.msd.com/gb/en/job/MSD1GBR431874ENGB)
 
 **Nielsen**
 - **Android Engineer - MTS 2/3** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017600916)
+- **Data Entry Coordinator I** · Mumbai · exp. not stated · [apply](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017628026)
 - **Identity Engineer (PAM)** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017579186)
 
 **Nike**
@@ -853,11 +952,17 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **OpenText**
 - **Associate Cloud Applications Consultant** · Hyderabad · exp. not stated · [apply](https://careers.opentext.com/us/en/job/OPJOPEUS54687EXTERNALENUS)
+- **Quality Assurance Developer** · Hyderabad · exp. not stated · [apply](https://careers.opentext.com/us/en/job/OPJOPEUS54685EXTERNALENUS)
 
 **PayU**
 - **Associate Quality Analyst** · Bengaluru · exp. not stated · [apply](https://careers.payu.in/PayU/job/Bengaluru-Associate-Quality-Analyst/54634880/)
 - **Business Analyst - BNPL Partnerships** · Bengaluru · exp. not stated · [apply](https://careers.payu.in/PayU/job/Bengaluru-Business-Analyst-BNPL-Partnerships/54634980/)
 - **Consultant** · Gurugram · exp. not stated · [apply](https://careers.payu.in/PayU/job/Gurgaon-Consultant/53382780/)
+- **Production Support Engineer (Python, Sql)** · Mumbai · exp. not stated · [apply](https://careers.payu.in/PayU/job/Mumbai-Production-Support-Engineer-%28Python%2C-Sql%29/3873980/)
+
+**PhysicsWallah**
+- **Data Analytics and GenAI Mentor** · India · exp. not stated · [apply](https://www.pw.live/pwskills/jobs/pw-data-analytics-genai-mentor-role)
+- **SDE-3 Backend Developer** · India · exp. not stated · [apply](https://www.pw.live/pwskills/jobs/pw-sde-3-backend-developer-opening)
 
 **Ping Identity**
 - **Software Quality Assurance Engineer II** · Bengaluru · exp. not stated · [apply](https://job-boards.greenhouse.io/pingidentity/jobs/8990958002)
@@ -890,15 +995,11 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Schlumberger (SLB)**
 - **P&S Master Data Management Specialist** · Coimbatore · exp. not stated · [apply](https://careers.slb.com/jobdescription.aspx?id=EF24631-en_US%201)
-- **Student Intern** · Pune, Coimbatore · fresher · internship · [apply](https://careers.slb.com/jobdescription.aspx?id=EF24834-en_US%201) · 4 openings, all on the web page
+- **Student Intern** · Pune, Coimbatore · fresher · internship · [apply](https://careers.slb.com/jobdescription.aspx?id=EF24050-en_US%201) · 4 openings, all on the web page
 
 **Signify**
 - **Development Engineer** · Noida · exp. not stated · [apply](https://www.careers.signify.com/global/en/job/SIGNGLOBAL366084ENGLOBALEXTERNAL)
 - **ML Operations Engineer** · Bengaluru · exp. not stated · [apply](https://www.careers.signify.com/global/en/job/SIGNGLOBAL367367ENGLOBALEXTERNAL)
-
-**Signzy**
-- **Associate Business Analyst** · Bengaluru · fresher · [apply](https://signzy.keka.com/careers/jobdetails/79418)
-- **Business Analyst** · Bengaluru · 2+ yrs · [apply](https://signzy.keka.com/careers/jobdetails/145022)
 
 **Silicon Labs**
 - **Engineer I - Design Validation** · Hyderabad · fresher · full-time · [apply](https://silabs.wd1.myworkdayjobs.com/en-US/SiliconLabsCareers/job/Hyderabad/Engineer-I---Design-Validation_21254-1)
@@ -923,11 +1024,11 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Apprentice Operations GBS India 2026** · Chennai · fresher · full-time · [apply](https://jobs.standardchartered.com/job/Chennai-Apprentice-Operations-GBS-India-2026/1367501757/)
 - **Apprentice WRB India 2026** · Mumbai · fresher · full-time · [apply](https://jobs.standardchartered.com/job/Mumbai-Apprentice-WRB-India-2026/1371885857/)
 - **Asso Dir, Surv\_ Analytics Adv Analytics** · Bengaluru · exp. not stated · [apply](https://jobs.standardchartered.com/job/Bangalore-Asso-Dir%2C-Surv_-Analytics-Adv-Analytics/1380201657/)
-- **Associate, Liquidity Reporting** · Chennai · exp. not stated · [apply](https://jobs.standardchartered.com/job/Chennai-Associate%2C-Liquidity-Reporting/1379902257/)
 - **AVP, Engg Analyst Models & Predictive Analytics** · Bengaluru · exp. not stated · [apply](https://jobs.standardchartered.com/job/Bangalore-AVP%2C-Engg-Analyst-Models-&-Predictive-Analytics/1374658857/)
 - **AVP, Test Automation Core Finance** · Bengaluru · exp. not stated · [apply](https://jobs.standardchartered.com/job/Bangalore-AVP%2C-Test-Automation-Core-Finance/1380536757/)
-- **Data Analyst, Risk Data Strategy** · Chennai · exp. not stated · [apply](https://jobs.standardchartered.com/job/Chennai-Data-Analyst%2C-Risk-Data-Strategy/1380669357/)
-- …and 4 more from Standard Chartered in `open.md` and on the web page
+- **Biz Analyst BCBS squad** · Chennai · exp. not stated · [apply](https://jobs.standardchartered.com/job/Chennai-Biz-Analyst-BCBS-squad/1378179757/)
+- **Credit Analyst Credit Initiation** · Delhi · exp. not stated · [apply](https://jobs.standardchartered.com/job/New-Delhi-Credit-Analyst-Credit-Initiation/1378013957/)
+- …and 5 more from Standard Chartered in `open.md` and on the web page
 
 **Swiss Re**
 - **Apprentice** · Bengaluru · fresher · full-time · [apply](https://careers.swissre.com/job/Bangalore-Apprentice-KA/1468209533/)
@@ -985,18 +1086,23 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Graduate Apprentice Trainee** · India · fresher · full-time · [apply](https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1373412355/) · 2 openings, all on the web page
 
 **Wells Fargo**
+- **Associate Fraud & Claims Operations Representative** · Hyderabad · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-594176/associate-fraud-claims-operations-representative/)
+- **Associate Operations Processor** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-587655/associate-operations-processor/)
+- **Institutional Investment Operations Associate** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-584632/institutional-investment-operations-associate/)
 - **Personal Banker St Cloud MN** · Place not stated · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-589731/personal-banker-st-cloud-mn/)
+- **Renewable Energy & Environmental Finance Analyst** · Place not stated · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-592447/renewable-energy-environmental-finance-analyst/)
+- **Securities Operations Associate - Trade Settlement** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-585164/securities-operations-associate-trade-settlement/)
+- **Technology Business Systems Consultant** · Hyderabad · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-561055/technology-business-systems-consultant/)
 
-**Zebra Technologies**
-- **Data engineer 1** · Bengaluru · exp. not stated · [apply](https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Data-engineer-1_JR103928)
-- **Intern** · Bengaluru · fresher · internship · [apply](https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Bengaluru-India/Intern_JR104436)
+**Zanskar**
+- **Graduate Engineer Trainee - Network Engineering** · Bengaluru · fresher · full-time · [apply](https://zanskar.keka.com/careers/jobdetails/87837)
 
 **Zendesk**
 - **Forward Deployed Engineer** · Maharashtra · exp. not stated · [apply](https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/job/Remote-Maharashtra-India/Forward-Deployed-Engineer_R35987)
 
 ---
 
-### Tier C · 852 roles from 146 companies
+### Tier C · 1266 roles from 155 companies
 
 **3M**
 - **Connector Design Engineer – Data Center Materials** · Bengaluru · exp. not stated · [apply](https://careers.3m.com/en/job/bengaluru/connector-design-engineer-data-center-materials/49341/103511567440)
@@ -1007,11 +1113,10 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Packaged App Development Associate** · Bengaluru · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675864_en&title=Packaged%20App%20Development%20Associate)
 
 **AccorHotel**
-- **Butler Associate** · Mumbai · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168036699)
 - **Duty Engineer** · Mysuru, Ahmedabad · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168220975) · 2 openings, all on the web page
-- **Guest Service Associate - Front Office** · Visakhapatnam, Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168042589) · 2 openings, all on the web page
+- **Guest Service Associate - Front Office** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168968389)
 - **Guest Service Associate @ ibis Thane** · Thane · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168169930)
-- **Reservation Associate** · Visakhapatnam · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168678379)
+- **Reservation Associate** · Visakhapatnam, India · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168678379) · 2 openings, all on the web page
 - **Security Officer** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168677219)
 - **Security Officer @ibis Mumbai Airport** · Mumbai · exp. not stated · [apply](https://jobs.smartrecruiters.com/accorhotel/744000168727789)
 
@@ -1039,7 +1144,6 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Founding Product Engineer** · India · exp. not stated · [apply](https://www.workatastartup.com/jobs/126866)
 - **Harness hillclimber (Member of Technical Staff)** · India · exp. not stated · [apply](https://www.workatastartup.com/jobs/124464)
 - **Implementation Engineer: Enterprise ERPs (Oracle, SAP, Dynamics, Salesforce, ServiceNow)** · Bengaluru · exp. not stated · [apply](https://www.workatastartup.com/jobs/125712)
-- **Member of Technical Staff, Infrastructure** · India · exp. not stated · [apply](https://www.workatastartup.com/jobs/124226)
 - **Member of Technical Staff, Research Engineer (Reinforcement Learning)** · India · exp. not stated · [apply](https://www.workatastartup.com/jobs/121224)
 - **Member of Technical Staff, Software Engineer** · India · exp. not stated · [apply](https://www.workatastartup.com/jobs/126054)
 - **Member of Technical Staff: AI agents for ERP implementation** · Bengaluru · exp. not stated · [apply](https://www.workatastartup.com/jobs/125711)
@@ -1053,6 +1157,9 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Ameriprise Financial**
 - **ServiceNow Developer and Operations** · Noida · exp. not stated · [apply](https://ameriprise.wd5.myworkdayjobs.com/en-US/Ameriprise/job/11073-Ameriprise-India---Noida---Embassy-Oxygen-Business-Park/ServiceNow-Administrator_R26_4461)
 
+**Applus IDIADA**
+- **CFD Engineer** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/applusidiada1/744000169083122)
+
 **Ascendion**
 - **Agent and Analytics Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.ascendion.com/careers/job/1970324837664826-agent-and-analytics-engineer-bangalore-karnataka-india?domain=ascendion.com) · 2 openings, all on the web page
 - **Data Engineer, Databricks** · Bengaluru · exp. not stated · [apply](https://jobs.ascendion.com/careers/job/1970324837664806-data-engineer-databricks-bangalore-karnataka-india?domain=ascendion.com) · 4 openings, all on the web page
@@ -1062,12 +1169,16 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Quality and Validation** · Bengaluru · exp. not stated · [apply](https://jobs.ascendion.com/careers/job/1970324837664831-quality-and-validation-bangalore-karnataka-india?domain=ascendion.com) · 3 openings, all on the web page
 - **Vulnerability Analyst** · Bengaluru · exp. not stated · [apply](https://jobs.ascendion.com/careers/job/1970324837669921-vulnerability-analyst-%E2%80%93-aws-automation-platforms-bangalore-karnataka-india?domain=ascendion.com)
 
+**ASSYSTEM**
+- **Bridge Design Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/assystem/744000169077360)
+
 **Avaloq**
 - **DevOps / System Integration Engineer** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/avaloq1/744000168163869)
 - **Software Engineer - ACP/Avaloq/PLSQL Developer** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/avaloq1/744000168684439)
 
 **Avaya**
 - **Applications Analyst I** · Bengaluru · exp. not stated · [apply](https://careers.avaya.com/job/Bangalore-Applications-Analyst-I/1468458333/)
+- **Applications Analyst II** · Pune · exp. not stated · [apply](https://careers.avaya.com/job/Pune-Applications-Analyst-II/1469399233/)
 - **IT Operations Analyst II** · Bengaluru · exp. not stated · [apply](https://careers.avaya.com/job/Bengaluru-IT-Operations-Analyst-II-KA/1469022633/)
 
 **Avery Dennison**
@@ -1165,6 +1276,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Coface**
 - **Commercial Administrator - Info Service Desk (BI - CBO)** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/coface/744000168807429)
+- **IT Risk Management Specialist (APR)** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/coface/744000169072909)
 - **Supervisor - BI ICON+** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/coface/744000168710151)
 - **Supervisor BI - SD** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/coface/744000168803823)
 
@@ -1187,6 +1299,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Junior Analyst** · India · exp. not stated · [apply](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11784?c=cornerstone)
 - **Product Support Specialist** · Pune, Hyderabad · exp. not stated · [apply](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11892?c=cornerstone) · 4 openings, all on the web page
 - **Professional Services Consultant** · Hyderabad, India · exp. not stated · [apply](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11862?c=cornerstone) · 4 openings, all on the web page
+- **SDET - AI Engineering** · Hyderabad · exp. not stated · [apply](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/12027?c=cornerstone) · 2 openings, all on the web page
 - **Software Engineer** · Hyderabad · exp. not stated · [apply](https://cornerstone.csod.com/ux/ats/careersite/2/home/requisition/11812?c=cornerstone) · 2 openings, all on the web page
 
 **Coulomb AI**
@@ -1204,7 +1317,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Data Engineer** · Pune · exp. not stated · [apply](https://cummins.jobs/pune-ind/data-engineer/B8AF3A231CA84017B2063DA51BB3A089/job/)
 - **Data Engineer 1** · Pune · exp. not stated · [apply](https://cummins.jobs/pune-ind/data-engineer-1/B00061033C5A4D938EA8D44C4576551A/job/)
 - **Data Engineer 2** · Pune · exp. not stated · [apply](https://cummins.jobs/pune-ind/data-engineer-2/F4CEE0D94718448F92B67DD09440D451/job/)
-- …and 28 more from Cummins in `open.md` and on the web page
+- …and 22 more from Cummins in `open.md` and on the web page
 
 **Danaher**
 - **Custom Upgrade Engineer** · Pune · exp. not stated · [apply](https://jobs.danaher.com/global/en/job/DANAGLOBALR1323739EXTERNALENGLOBAL)
@@ -1219,22 +1332,23 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Global Travel & Expense Consultant (mfd) 411 018** · Pune · exp. not stated · [apply](https://jobs.danfoss.com/job/Pune-Global-Travel-&-Expense-Consultant-%28mfd%29-411-018/1380195157/)
 
 **DHL IT Services**
-- **AFR - Associate** · Maharashtra · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV397621ENAMEREXTERNAL) · 3 openings, all on the web page
-- **Analyst** · Bengaluru · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV399165ENAMEREXTERNAL)
-- **Associate Finance Analyst - OTC** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV395323ENAMEREXTERNAL)
-- **BI & Data Engineer (Frontend & Backend)** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV396910ENAMEREXTERNAL)
-- **Data Engineer & Analyst – Data Pipelines & Analytics (Backend)** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV398728ENAMEREXTERNAL)
-- **Expert - Business Support - Facilitator** · Mumbai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV398471ENAMEREXTERNAL)
-- **Expert - Process Automation** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV396874ENAMEREXTERNAL) · 2 openings, all on the web page
-- **Expert - Purchasing Support** · Mumbai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV381035ENAMEREXTERNAL)
-- **Video Coder** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV398745ENAMEREXTERNAL)
+- **AFR - Associate** · Maharashtra · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV397621ENAMEREXTERNAL) · 6 openings, all on the web page
+- **Analyst** · Bengaluru · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV399165ENAMEREXTERNAL) · 2 openings, all on the web page
+- **Associate Finance Analyst - OTC** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV395323ENAMEREXTERNAL) · 2 openings, all on the web page
+- **BI & Data Engineer (Frontend & Backend)** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV396910ENAMEREXTERNAL) · 2 openings, all on the web page
+- **Data Engineer & Analyst – Data Pipelines & Analytics (Backend)** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV398728ENAMEREXTERNAL) · 2 openings, all on the web page
+- **Expert - Business Support** · Maharashtra · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV394312ENGLOBALEXTERNAL)
+- **Expert - Business Support - Facilitator** · Mumbai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV398471ENAMEREXTERNAL) · 2 openings, all on the web page
+- **Expert - Process Automation** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV396874ENAMEREXTERNAL) · 4 openings, all on the web page
+- **Expert - Purchasing Support** · Mumbai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV381035ENAMEREXTERNAL) · 2 openings, all on the web page
+- **Video Coder** · Chennai · exp. not stated · [apply](https://careers.dhl.com/amer/en/job/DPDHGLOBALAV398745ENAMEREXTERNAL) · 2 openings, all on the web page
 
 **Diebold Nixdorf**
+- **Associate Service Desk Representative** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888)
 - **Network and Systems Administration Analyst (DIA, VPLS & DCI, Telecom, LTE)** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20935)
 
 **DP World**
 - **Group SDE II - P&T Systems** · Bengaluru · exp. not stated · [apply](https://www.dpworld.com/en/careers/vacancies/group-sde-ii-p-and-t-systems-orc-req-24946)
-- **Technical Service Specialist** · Place not stated · exp. not stated · [apply](https://www.dpworld.com/en/careers/vacancies/technical-service-specialist-orc-req-22299)
 
 **Dr. Reddy's**
 - **ASAT Associate** · Hyderabad · exp. not stated · [apply](https://jobs.smartrecruiters.com/drreddyslaboratorieslimited/744000169007679)
@@ -1252,11 +1366,16 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **DrDroid**
 - **Applied AI Engineer** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/trellis-ai/jobs/NCkj7yT-applied-ai-engineer)
 - **Design Engineer** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/truewind/jobs/klMzG4R-design-engineer)
+- **Forward Deployed Engineer** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/confido/jobs/XgiWhOL-forward-deployed-engineer) · 2 openings, all on the web page
 - **Founding Software Engineer, Agents & Infrastructure** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/docket-2/jobs/UhyHk0e-founding-software-engineer-agents-infrastructure)
 - **Product Reliability Engineer** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/pointone/jobs/7Ga5V89-product-reliability-engineer)
 - **SDE3 Backend** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/material-depot/jobs/8IHa3WI-sde3-backend)
-- **Software Engineer** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/confido/jobs/fm8NtZT-software-engineer) · 2 openings, all on the web page
+- **Software Engineer** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/confido/jobs/fm8NtZT-software-engineer)
 - **Software Engineer (Full Stack)** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/kobalt-labs/jobs/NpKtQhi-software-engineer-full-stack)
+- **Software Engineer (Full-stack)** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/tracecat/jobs/iatK7cl-software-engineer-full-stack)
+
+**DXC Technology**
+- **SAP SRM Consultant** · Place not stated · exp. not stated · [apply](https://careers.dxc.com/job/24351775/sap-srm-consultant-riyadh-sa/)
 
 **Easebuzz**
 - **Data Engineering** · Pune · exp. not stated · [apply](https://easebuzz.hire.trakstar.com/jobs/fk0pgej/)
@@ -1277,7 +1396,6 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Emerson**
 - **Applications and Systems Engineer 1** · Pune · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012703)
 - **Applications and Systems Engineer 2** · Pune · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016098)
-- **Applications and Systems Engineer 3** · Chennai · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015222)
 - **Apprentice** · Pune · fresher · full-time · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015998)
 - **DCS Engineer** · Noida · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015800) · 4 openings, all on the web page
 - **DX Proposal Engineer** · Noida · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016026)
@@ -1285,7 +1403,11 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Engineer - ETO** · Pune · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015646)
 - **Engineer-Solar BESS SCADA PPC** · Noida · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015203)
 - **Product Certification Engineer** · Pune · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015814)
-- …and 1 more from Emerson in `open.md` and on the web page
+- **Simulation Engineer** · Noida · exp. not stated · [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016022)
+
+**Endava**
+- **Android Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/endava/744000169072739)
+- **IOS Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/endava/744000169072719)
 
 **Ensono**
 - **Associate Applications Support Specialist** · Bengaluru · fresher · [apply](https://ensono.com/company/careers/jobs-board/?gh_jid=4760925005)
@@ -1309,7 +1431,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Infrastructure Windows IT System Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/eurofins/744000168497077) · 2 openings, all on the web page
 
 **EXL**
-- **Analyst** · Haryana · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23127)
+- **Analyst** · Haryana, Noida · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23127) · 2 openings, all on the web page
 - **Business Analyst** · Noida, Maharashtra · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22371) · 2 openings, all on the web page
 - **Data Analyst** · Gurugram · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23709)
 - **Data Analyst (Advanced Excel and Power BI)** · Gurugram · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15714)
@@ -1320,8 +1442,17 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Transformation Solution Consultant** · Noida · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/17461)
 
 **EY**
-- **EY-Parthenon Consultant Strategy - Private Equity (w/m/d)** · Place not stated · exp. not stated · [apply](https://careers.ey.com/ey/job/Berlin-EY-Parthenon-Consultant-Strategy-Private-Equity-%28wmd%29-BE-10117/1452421933/)
-- **Financial Restructuring Consulting \| EY-Parthenon (w/m/d)** · Place not stated · exp. not stated · [apply](https://careers.ey.com/ey/job/Vienna-Financial-Restructuring-Consulting-EY-Parthenon-%28wmd%29-1220/1442790633/)
+- **Agile-DE-Application Engineer-VG-CTO0048** · Hyderabad · exp. not stated · [apply](https://careers.ey.com/ey/job/Hyderabad-Agile-DE-Application-Engineer-VG-CTO0048-TG-500081/1453614633/)
+- **Agile-DE-Platform Engineer-VG-TechEnable** · Hyderabad · exp. not stated · [apply](https://careers.ey.com/ey/job/Hyderabad-Agile-DE-Platform-Engineer-VG-TechEnable-TG-500081/1453614533/)
+- **Analyst - Assurance - National - ASU - Audit - Standards and Methodologies - Pune** · Pune · exp. not stated · [apply](https://careers.ey.com/ey/job/Pune-Analyst-Assurance-National-ASU-Audit-Standards-and-Methodologies-Pune-MH-411006/1468173833/)
+- **Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Ahmedabad** · Ahmedabad · exp. not stated · [apply](https://careers.ey.com/ey/job/Ahmedabad-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Ahmedabad-GJ-380059/1461238833/)
+- **Analyst - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Analyst-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1467444033/) · 2 openings, all on the web page
+- **Analyst - Business Consulting Risk - CHS - CNS - Risk - Digital Risk - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Analyst-Business-Consulting-Risk-CHS-CNS-Risk-Digital-Risk-Gurgaon-HR-122003/1461409333/)
+- **Analyst - Business Consulting Risk - CHS - CNS - Risk - Process & Controls - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Analyst-Business-Consulting-Risk-CHS-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1467174033/) · 2 openings, all on the web page
+- **Analyst - Business Consulting Risk - OTHSolution - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Analyst-Business-Consulting-Risk-OTHSolution-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1462217533/)
+- **Analyst - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Analyst-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Bangalore-KA-560001/1466101033/) · 2 openings, all on the web page
+- **Analyst - Business Consulting Risk - TMT - CNS - Risk - Process & Controls - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Analyst-Business-Consulting-Risk-TMT-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1468644733/) · 2 openings, all on the web page
+- …and 362 more from EY in `open.md` and on the web page
 
 **Flex**
 - **Analyst - Accounts Payable** · Coimbatore · exp. not stated · [apply](https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/India-Coimbatore/Analyst---Accounts-Payable_WD237298)
@@ -1357,10 +1488,6 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Data Engineer CloudSaaS Technical(SnowflakeData)** · Bengaluru · exp. not stated · [apply](https://www.jobs.global.fujitsu.com/job/Bangalore-Data-Engineer-CloudSaaS-Technical%28SnowflakeData%29-KA/4771650/) · 2 openings, all on the web page
 - …and 22 more from Fujitsu in `open.md` and on the web page
 
-**Genpact**
-- **Associate - F&A - R2R 5A** · Hyderabad · exp. not stated · [apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Associate---F-A---R2R-5A_JR10043057-1)
-- **Consultant, Enterprise Data Advisory 4A** · Chennai · exp. not stated · [apply](https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/1401-G-India-RMZ-One-Paramount-Porur-Chennai/Consultant--Enterprise-Data-Advisory-4A_JR10039119)
-
 **GlobalLogic (Hitachi)**
 - **Consultant ML Engineer (IRC310141) IRC310141** · Place not stated · exp. not stated · [apply](https://www.globallogic.com/careers/consultant-ml-engineer-irc310141-irc310141/)
 - **Contract System Engineer IRC310172** · Place not stated · exp. not stated · [apply](https://www.globallogic.com/careers/contract-system-engineer-irc310172/)
@@ -1392,16 +1519,22 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Human Archive**
 - **Operations Engineer** · Gurugram · 2+ yrs · [apply](https://jobs.ashbyhq.com/humanarchive/34b7138c-dbd2-4804-b522-5f9e30462d84)
 
+**ICON plc**
+- **RAVE Database Developer** · Bengaluru · exp. not stated · [apply](https://careers.iconplc.com/job/bengaluru/rave-database-developer/3784/46562886144)
+- **Statistical Programmer II** · Bengaluru · exp. not stated · [apply](https://careers.iconplc.com/job/bengaluru/statistical-programmer-ii/3784/47018157888)
+
 **ideaForge**
 - **Cybersecurity Engineer - Defensive Security** · Mumbai · exp. not stated · [apply](https://app.webbtree.com/ideaforge/iOaplOOYx4AfrULYSGkaesweqeq/job-board/career/jobdetail/2aca36af-02bf-41d9-88a7-15ccf0f6fd90)
 - **Cybersecurity Engineer - Offensive Security** · Mumbai · exp. not stated · [apply](https://app.webbtree.com/ideaforge/iOaplOOYx4AfrULYSGkaesweqeq/job-board/career/jobdetail/fb0a7266-35c4-42f2-a4cc-ba945a0cb9f4)
 - **System Integration Engineer (Hybrid UAV Platform)** · Mumbai · exp. not stated · [apply](https://app.webbtree.com/ideaforge/iOaplOOYx4AfrULYSGkaesweqeq/job-board/career/jobdetail/0860f719-242c-4046-a62b-da0ede25de05)
 
+**IHG Hotels & Resorts**
+- **F&B Guest Service Associate - HOLIDAY INN EXPRESS KOLKATA NEW TOWN** · India · exp. not stated · [apply](https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173112)
+
 **INDEGENE LIMITED**
 - **Junior Submission Specialist** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/indegenelimited/6000000001672216)
 
 **InferEdge**
-- **Software Engineer (Full-stack)** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/tracecat/jobs/iatK7cl-software-engineer-full-stack)
 - **🚀 AI Engineer, Platform** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/readily/jobs/Wx4vvAv-ai-engineer-platform)
 
 **Infra.Market**
@@ -1432,7 +1565,6 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Koshex**
 - **Member of Technical Staff** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/cloudcruise/jobs/rp2WeYB-member-of-technical-staff)
-- **Software Engineer** · India · exp. not stated · [apply](https://www.ycombinator.com/companies/middesk/jobs/gjYyOLh-software-engineer)
 
 **Kotak Mahindra Bank**
 - **Audit Executive-Specialized Internal Audit\_SUPPORT SERVICES\_0616\_\_1082136** · Mumbai · exp. not stated · internship · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/282760)
@@ -1442,10 +1574,10 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **HO BIU Financials\_HO & SUPPORT\_0818\_\_1000570** · Mumbai · exp. not stated · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/282229)
 - **MIS Executive\_Comm. Bank HO & Support\_0177\_1288\_1094279** · Maharashtra · exp. not stated · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272227)
 - **Operations Team Member\_SUPPORT SERVICES\_0218\_\_1064725** · Mumbai, Maharashtra · exp. not stated · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/282228) · 2 openings, all on the web page
-- **Risk Analyst\_SUPPORT SERVICES\_0897\_\_1049849** · Mumbai · exp. not stated · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281754)
 - **Secreterial Team Member\_SUPPORT SERVICES\_0613\_\_1114504** · Mumbai · exp. not stated · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/282560)
 - **Sky-Analyst-Service Quality\_Sky Channel\_0153\_\_1004578** · Mumbai · exp. not stated · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281939)
-- …and 18 more from Kotak Mahindra Bank in `open.md` and on the web page
+- **Software Developer Engineer 1\_Digital Banking Kotak 811\_0434\_\_1068993** · Karnataka · exp. not stated · [apply](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/283149)
+- …and 20 more from Kotak Mahindra Bank in `open.md` and on the web page
 
 **KPMG**
 - **Analyst - A1 - GTS** · Hyderabad · exp. not stated · [apply](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30048122)
@@ -1464,6 +1596,9 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **LaunchDarkly**
 - **Recruiting Coordinator** · Bengaluru · exp. not stated · [apply](https://job-boards.greenhouse.io/launchdarkly/jobs/8237456003)
+
+**Lexi**
+- **AI Engineer** · India · exp. not stated · [apply](https://www.getlexi.io/careers/ai-engineer-chennai)
 
 **Lokal**
 - **Human Resource Business Patner-Intern** · Bengaluru · fresher · internship · [apply](https://apply.workable.com/lokal-app/j/5BCB305DD1/)
@@ -1546,11 +1681,13 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Neysa**
 - **L1 Linux System Administrator** · Mumbai · exp. not stated · [apply](https://neysa.ai/careers/job-openings/?job_id=71205)
 - **System Engineer L2 – Linux Systems & Storage** · Kolkata · exp. not stated · [apply](https://neysa.ai/careers/job-openings/?job_id=70254)
+- **System Engineer L3 – Linux Systems and Storage** · Mumbai · exp. not stated · [apply](https://neysa.ai/careers/job-openings/?job_id=52009)
 
 **NielsenIQ**
 - **Analyst, Employee Experience** · Vadodara · exp. not stated · [apply](https://jobs.smartrecruiters.com/nielseniq/744000168682229)
 - **Data Scientist** · Vadodara · exp. not stated · [apply](https://jobs.smartrecruiters.com/nielseniq/744000169006388)
 - **Executive BI** · Gurugram · exp. not stated · [apply](https://jobs.smartrecruiters.com/nielseniq/744000168862546)
+- **Leadership Enablement Associate - Finance Operations** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/nielseniq/744000169096004)
 - **R2R Analyst** · Pune · exp. not stated · [apply](https://jobs.smartrecruiters.com/nielseniq/744000168721344)
 - **Software Engineer** · Chennai · exp. not stated · [apply](https://jobs.smartrecruiters.com/nielseniq/744000168857419)
 
@@ -1565,21 +1702,21 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Industrial Contract Manufacturer Support Engineer** · India · exp. not stated · [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41839)
 - **Shift Engineer - Industrial Engineering** · India · exp. not stated · [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42145)
 - **SMT Engineer** · India · exp. not stated · [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42614)
+- **Software Engineer** · India · exp. not stated · [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37302)
 - **Subject Matter Expert - Cloud Infrastructure** · India · exp. not stated · [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40999)
-- **SW Engineer** · India · exp. not stated · [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42254)
 
 **NTT DATA**
+- **Asset Management - Systems Integration Specialist Advisor** · India · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBAL2242EXTERNALENGLOBAL)
 - **Business Intelligence Specialist** · India · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBAL2098EXTERNALENGLOBAL)
 - **Cross Technology Managed Services Engineer (L3)** · Mumbai · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBALR153926EXTERNALENGLOBAL)
 - **Cross Technology Managed Services Engineer (L4)** · Hyderabad · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBALR153326EXTERNALENGLOBAL)
 - **Data Engineer - Offshore** · India · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBAL2153EXTERNALENGLOBAL)
+- **L1 - MS Engineer - MCNI** · Mumbai · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBALR153731EXTERNALENGLOBAL)
 - **Medical Recs Coding & Transc. Analyst** · India · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBAL2170EXTERNALENGLOBAL) · 2 openings, all on the web page
 - **MS Engineer - DLP** · Chennai · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBALR153060EXTERNALENGLOBAL)
 - **MS Engineer L1 VC support** · Delhi · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBALR148956EXTERNALENGLOBAL)
-- **MS Technical Specialist - Security** · Bengaluru · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBALR149733EXTERNALENGLOBAL)
-- **Production Support** · India · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBAL3976EXTERNALENGLOBAL)
-- **Tech Consultant - DevOps** · India · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBAL4356EXTERNALENGLOBAL)
-- …and 1 more from NTT DATA in `open.md` and on the web page
+- **MS Engineer L1-VMware** · Mumbai · exp. not stated · [apply](https://careers.nttdata.com/global/en/job/NTT1GLOBALR153945EXTERNALENGLOBAL)
+- …and 7 more from NTT DATA in `open.md` and on the web page
 
 **OakNorth**
 - **Software Engineer (Application Security)** · Gurugram · exp. not stated · [apply](https://jobs.ashbyhq.com/oaknorth/bad0d11f-9d31-4fdc-9b0c-e53c53427958)
@@ -1596,6 +1733,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Progress Software**
 - **Customer Application Engineer** · Bengaluru · exp. not stated · [apply](https://www.progress.com/company/careers/open-positions/customer-application-engineer-o0BeBfwa)
+- **Customer Application Engineer (.NET)** · Bengaluru · exp. not stated · [apply](https://www.progress.com/company/careers/open-positions/customer-application-engineer-%28-net%29-o0BeBfwa)
 
 **Qualitest**
 - **C# .NET Developer** · Bengaluru · exp. not stated · [apply](https://careers.quality-ai.com/job/Bangalore-C-_NET-Developer-560045/62639044/) · 2 openings, all on the web page
@@ -1617,7 +1755,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Controls Engineer** · Bengaluru · exp. not stated · [apply](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125771EXTERNALENGLOBAL)
 - **Data Engineer** · Chennai · exp. not stated · [apply](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125795EXTERNALENGLOBAL)
 - **Design Engineer – Air Systems** · Bengaluru · exp. not stated · [apply](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125761EXTERNALENGLOBAL)
-- …and 14 more from Quest Global in `open.md` and on the web page
+- …and 16 more from Quest Global in `open.md` and on the web page
 
 **Rackspace Technology**
 - **Azure Cloud Engineer II - Night shift** · Gurugram · exp. not stated · [apply](https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/IND-Work-from-Home-Gurgaon/Azure-Cloud-Engineer-II---Night-shift_R-24003)
@@ -1652,6 +1790,10 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Siemens Energy**
 - **Technical Onboarding Specialist** · Gurugram · exp. not stated · [apply](https://jobs.omterra.com/en_US/jobs/FolderDetail/Technical-Onboarding-Specialist/309700)
 
+**Skyroot Aerospace**
+- **Business Finance Associate** · Hyderabad · exp. not stated · [apply](https://skyroot.zohorecruit.in/jobs/Careers/64470000019640065/Business-Finance-Associate)
+- **Space Engineer I - Design** · Hyderabad · fresher · full-time · [apply](https://skyroot.zohorecruit.in/jobs/Careers/64470000019645011/Space-Engineer-I-Design)
+
 **Slidely AI**
 - **AI Software Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.dover.com/Slidely%20AI/e6f37459-6e28-4d95-bc5f-80ccf30930f6?rs=76643084)
 - **Software Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.dover.com/Slidely%20AI/5f2b8930-240c-47f3-90d2-b7a5455866c5?rs=76643084)
@@ -1663,9 +1805,8 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **2027 Summer Analyst, Class of 2028, Wavebreak** · India · exp. not stated · [apply](https://wellfound.com/jobs/5293248-2027-summer-analyst-class-of-2028-wavebreak)
 - **Analyst/Associate, Co-Investment Monitoring - Private Debt** · India · exp. not stated · [apply](https://wellfound.com/jobs/5169133-analyst-associate-co-investment-monitoring-private-debt)
 - **Forward Deployed Engineer** · India · exp. not stated · [apply](https://wellfound.com/jobs/5431704-forward-deployed-engineer)
-- **NLM Biomedical Literature, Scientific Publishing & AI/ML Search Engineer** · India · exp. not stated · [apply](https://wellfound.com/jobs/5389459-nlm-biomedical-literature-scientific-publishing-ai-ml-search-engineer)
-- **Product Engineer** · India · exp. not stated · [apply](https://wellfound.com/jobs/5389516-product-engineer)
-- **Research Engineer (Options)** · India · exp. not stated · [apply](https://wellfound.com/jobs/5139394-research-engineer-options)
+- **Founding Engineer** · India · exp. not stated · [apply](https://wellfound.com/jobs/5432008-founding-engineer)
+- **Junior Applied AI Engineer** · India · exp. not stated · [apply](https://wellfound.com/jobs/5432009-junior-applied-ai-engineer)
 - **Software Engineer** · India · exp. not stated · [apply](https://wellfound.com/jobs/5145629-software-engineer)
 - **XBert AI Customer Implementation Specialist** · India · exp. not stated · [apply](https://wellfound.com/jobs/5158536-xbert-ai-customer-implementation-specialist)
 
@@ -1693,14 +1834,9 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Quality Assurance Engineer (Forward Deployed / Agentic AI) - L3** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/sutherland/744000168854519)
 
 **Synechron**
-- **.net + React** · Hyderabad · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Hyderabad--Eco-Park/XMLNAME-net---React_JR1046926-2)
 - **Cloud Data Engineer - Snowflake, DBT, Airflow and AWS, Teraform, CICD** · Bengaluru · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Bengaluru---EC-2-Gateway-campus/Cloud-Data-Engineer---Snowflake--DBT--Airflow-and-AWS--Teraform--CICD_JR1047095)
 - **Data Engineer** · Pune · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Pune---Kharadi-EON-II/Data-Engineer_JR1046588-1) · 2 openings, all on the web page
-- **Devin & GenAI Technology Leader – Cloud Architecture, Agile & Software Delivery** · Hyderabad · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Hyderabad--Eco-Park/Devin---GenAI-Technology-Leader---Cloud-Architecture--Agile---Software-Delivery_JR1045844)
-- **Dot Net Developer** · Bengaluru · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Bengaluru---Bellandur-GTP/Dot-Net-Developer_JR1047014-1)
-- **Java Full stack** · Bengaluru · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Bengaluru---Bellandur-GTP/Java-Full-stack_JR1046895-1)
 - **Jr. Java Full Stack Developer** · Pune · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Pune---Kharadi-EON-II/Jr-Java-Full-Stack-Developer_JR1046598-1)
-- **Python + Gen AI Developer** · Bengaluru · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Bengaluru---Bellandur-GTP/Python---Gen-AI-Developer_JR1046997-1)
 - **VisionPLUS Developer (TRAMS)** · Bengaluru · exp. not stated · [apply](https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Bengaluru---EC-2-Gateway-campus/VisionPLUS-Developer--TRAMS-_JR1046851-1)
 
 **Syngenta Group**
@@ -1725,6 +1861,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Tessolve**
 - **Associate Engineer** · Chennai · exp. not stated · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100241EXTERNALENIN)
 - **Circuit Intern: Bangalore** · Bengaluru · fresher · internship · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100246EXTERNALENIN)
+- **Consultant** · Bengaluru · exp. not stated · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100238EXTERNALENIN) · 2 openings, all on the web page
 - **Design Engineer 1** · Hubballi · exp. not stated · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINTSV31121EXTERNALENIN)
 - **Fresher Requirement - Apprentice - Program Management** · Bengaluru · fresher · full-time · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100167EXTERNALENIN) · 3 openings, all on the web page
 - **Intern** · Hubballi, Bengaluru · fresher · internship · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100269EXTERNALENIN) · 2 openings, all on the web page
@@ -1732,8 +1869,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **PD Design engineer 2** · Bengaluru · exp. not stated · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100193EXTERNALENIN)
 - **PDK Engineer** · Hubballi · exp. not stated · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINTSV31122EXTERNALENIN)
 - **Python Automation Engineer - CW Engineer for Audio infotainment & AutoSAR** · Bengaluru · exp. not stated · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100262EXTERNALENIN)
-- **Software Dev Engineer - C#, Docker, Kubernetes, Devops, CI/CD** · Bengaluru · exp. not stated · [apply](https://careers.tessolve.com/in/en/job/TBXTAAINP100283EXTERNALENIN)
-- …and 11 more from Tessolve in `open.md` and on the web page
+- …and 13 more from Tessolve in `open.md` and on the web page
 
 **Textron**
 - **Engineer II** · Bengaluru · exp. not stated · [apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=345568&lang=en)
@@ -1762,6 +1898,14 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Developer II (Full Stack Java)** · Bengaluru · exp. not stated · [apply](https://careers.united.com/us/en/job/UAIUADUSJR2026000151EXTERNALENUS)
 - **UI Frontend Developer** · Gurugram · exp. not stated · [apply](https://careers.united.com/us/en/job/UAIUADUSJR2026000760EXTERNALENUS)
 
+**upGrad**
+- **Data Types in Tableau Explained: Use Cases and Practical Examples** · India · exp. not stated · [apply](https://www.upgrad.com/blog/data-types-in-tableau/)
+- **Generative AI Course Fees and Duration in India: Complete Guide** · India · exp. not stated · [apply](https://www.upgrad.com/blog/generative-ai-course-fees-and-duration/)
+- **How to Become a Software Tester: Skills, Certifications & Salary** · India · exp. not stated · [apply](https://www.upgrad.com/blog/how-to-become-a-software-tester/)
+- **Learning Agent in AI: Architecture, Types, Examples, and Real-World Applications** · India · exp. not stated · [apply](https://www.upgrad.com/blog/learning-agent-in-ai/)
+- **Management Consultant Resume: Best Writing Guide & Examples** · India · exp. not stated · [apply](https://www.upgrad.com/blog/management-consultant-resume/)
+- **Prompt Engineer Qualifications: What You Need to Get Started** · India · exp. not stated · [apply](https://www.upgrad.com/blog/what-qualification-do-i-need-to-become-prompt-engineer/)
+
 **Veradigm**
 - **Contractor-Product Support Intern** · Pune · fresher · internship · [apply](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Pune-India/Contractor_JR11321)
 
@@ -1769,6 +1913,9 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **AI CoE Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/version1/744000168228870)
 - **Security Operations Analyst** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/version1/744000168214070)
 - **SQL Server DBA Consultant** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/version1/744000168226639)
+
+**Victoria's Secret**
+- **Seasonal Associate-Streets at Southpoint** · Place not stated · exp. not stated · [apply](https://careers.victoriassecret.com/en/job/24350572/seasonal-associate-streets-at-southpoint-durham-nc/)
 
 **VOIS (Vodafone)**
 - **Azure Cloud Platform Expert - VOIS** · Pune · exp. not stated · [apply](https://jobs.vodafone.com/careers/job/563018698204824-azure-cloud-platform-expert-vois-pune-maharashtra-india?domain=vodafone.com)
@@ -1779,6 +1926,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Technical Leader - Software** · India · exp. not stated · [apply](https://www.voyaindia.com/career-inner-page/36615/)
 
 **Wabtec**
+- **Controls Design Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.smartrecruiters.com/wabtec/3743990017626866)
 - **IT Service First Level** · Mysuru · exp. not stated · [apply](https://jobs.smartrecruiters.com/wabtec/3743990017553916)
 
 **Weekday**
@@ -1789,10 +1937,10 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **DevOps Engineer** · Chennai · exp. not stated · [apply](https://apply.workable.com/weekday-1/j/96E813F7B4/)
 - **Dialogflow CX Developer** · Hyderabad · exp. not stated · [apply](https://apply.workable.com/weekday-1/j/BE32EF3CB7/)
 - **Engineer** · Delhi · exp. not stated · [apply](https://apply.workable.com/weekday-1/j/75E0C794CA/)
+- **FDE Engineer Data Heavy** · Remote · exp. not stated · [apply](https://apply.workable.com/weekday-1/j/E615D500E4/)
 - **Financial Risk Intelligence Analyst** · Bengaluru · exp. not stated · [apply](https://apply.workable.com/weekday-1/j/A46CFF1CB0/)
 - **Investement Associate** · Mumbai · exp. not stated · [apply](https://apply.workable.com/weekday-1/j/127B0BDF6E/)
-- **Investment Associate** · Mumbai · exp. not stated · [apply](https://apply.workable.com/weekday-1/j/CF6960276B/) · 3 openings, all on the web page
-- …and 6 more from Weekday in `open.md` and on the web page
+- …and 10 more from Weekday in `open.md` and on the web page
 
 **Worldline**
 - **Associate Consultant Testing** · Pune · exp. not stated · [apply](https://jobs.worldline.com/job/Pune-Associate-Consultant-Testing-MH/1374570657/)
@@ -1810,12 +1958,12 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Digital Transformation Consultant** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102053EXTERNALENIN)
 - **Dynamics 365 Business Central / NAV Technical Consultant (8-10 Years)** · Pune · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101720EXTERNALENIN)
 - **Finance Consultant – Controllership** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102113EXTERNALENIN)
-- **Functional Consultant (Assortment Planning)** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102011EXTERNALENIN)
-- **Functional Consultant (Merchandise Financial Planning)** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102013EXTERNALENIN)
 - **Functional Consultant (MFP/AP)** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102139EXTERNALENIN)
-- **Functional Consultant (Replenishment Planning)** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102012EXTERNALENIN)
 - **Integration Consultant** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102107EXTERNALENIN)
-- …and 5 more from Xoriant in `open.md` and on the web page
+- **Integration Consultant (o9+Int3+Retail)** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102138EXTERNALENIN)
+- **SAP ABAP Consultant** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP102074EXTERNALENIN) · 2 openings, all on the web page
+- **Technical Consultant** · Pune · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101847EXTERNALENIN)
+- …and 1 more from Xoriant in `open.md` and on the web page
 
 **xPay**
 - **Finance Associate** · India · exp. not stated · [apply](https://www.xpaycheckout.com/careers/finance-associate)
@@ -1834,14 +1982,15 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **DE&A - Core - Cloud Data Engineering - Databricks** · Pune · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153995_2)
 - **DE&A - Python Data Engineer** · Bengaluru · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155527)
 - **DE&A - Python,SQL** · Bengaluru · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155528)
+- **Enterprise SaaS - MSD - CE/CRM - Developer** · Pune · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153000_2)
+- **ESaaS - Oracle - Functional - Cloud CRM** · Pune · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/153859_4) · 2 openings, all on the web page
 - **Guidewire ClaimCenter Integration Developer** · India · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155371)
-- **INTEGRATION ENGINEER** · India · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155135)
-- **ITSM Implementation Migration Upgrade Development** · Bengaluru · exp. not stated · [apply](https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155513)
-- …and 12 more from Zensar in `open.md` and on the web page
+- …and 15 more from Zensar in `open.md` and on the web page
 
 **ZF**
 - **Dy.Engineer- EHS** · Coimbatore · exp. not stated · [apply](https://jobs.zf.com/job/Coimbatore-Dy_Engineer-EHS-TN-641659/1468998733/)
+- **FEA Simulation Engineer** · Chennai · exp. not stated · [apply](https://jobs.zf.com/job/Chennai-FEA-Simulation-Engineer-TN-631604/1469380933/)
 
-Everything open (704 roles plus 6985 worth a look) is in `open.md` next to this file.
+Everything open (733 roles plus 7530 worth a look) is in `open.md` next to this file.
 
-Generated 27 Dec 2026 18:20 IST · 1680 sources on record. Report problems or missing companies on GitHub: https://github.com/harsh7raj/jobwatch/issues
+Generated 28 Dec 2026 18:55 IST · 1713 sources on record. Report problems or missing companies on GitHub: https://github.com/harsh7raj/jobwatch/issues
