@@ -102,7 +102,7 @@
     .bar { gap: 8px; }
     .brand { font-size: 21px; } .brand svg { width: 29px; height: 29px; }
     .bar .when { display: none; }
-    .bar .btn { margin-left: auto; padding: 6px 11px; }
+    .brand { margin-right: auto; } .bar .btn { padding: 6px 10px; } .bar .btn svg { display: none; }
     h1 { margin-top: 18px; }
     .stats { font-size: 15px; gap: 2px 18px; } .stats li + li::before { content: none; }
     .tabs { gap: 0; overflow-x: auto; scrollbar-width: none; } .tabs button { padding: 10px 7px; gap: 6px; font-size: 15px; } .n { padding: 1px 7px; font-size: 13px; }
@@ -117,7 +117,7 @@
     .t { grid-column: 1 / 3; } .job .save { grid-column: 3; grid-row: 1 / 3; }
     .place { grid-column: 1; font-size: 15px; gap: 5px; } .place svg { width: 15px; height: 15px; } .exp { grid-column: 2; font-size: 15px; } .go { display: none; }
   }
-  @media (max-width: 370px) { .tabs button svg { display: none; } .tabs button { font-size: 14px; } }
+  @media (max-width: 370px) { .bar { gap: 6px; } .brand { font-size: 19px; gap: 7px; } .brand svg { width: 26px; height: 26px; } .bar .btn { font-size: 14px; padding: 6px 9px; } .tabs button svg { display: none; } .tabs button { font-size: 14px; } }
   @media (max-width: 335px) { .tabs button { padding-left: 3px; padding-right: 3px; font-size: 13px; } }
   #visitors { margin: 8px 0 0; color: var(--soft, var(--muted)); font-size: 14px; }
 </style>
@@ -134,6 +134,7 @@
   <symbol id="web" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M24 3 40.4 10.9 44.5 28.7 33.1 42.9H14.9L3.5 28.7 7.6 10.9Z"/><path d="M24 11 34.2 15.9 36.7 26.9 29.6 35.7H18.4L11.3 26.9 13.8 15.9Z"/><circle cx="24" cy="24" r="6.4"/><path d="M24 3v14.6M40.4 10.9 29 20M44.5 28.7l-14.3-3.3M33.1 42.9 26.8 29.8M14.9 42.9l6.3-13.1M3.5 28.7l14.3-3.3M7.6 10.9 19 20"/></g><circle cx="24" cy="24" r="2.4" fill="currentColor"/></symbol>
   <symbol id="cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 2.8v4M16 2.8v4"/></symbol>
   <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M8.5 6H18v9.5"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11.5M6.5 10.5 12 16l5.5-5.5M5 20h14"/></symbol>
   <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.3M12 19.2v2.3M2.5 12h2.3M19.2 12h2.3M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></symbol>
   <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2Z"/></symbol>
   <symbol id="mark" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-5-6 5Z"/></symbol>
@@ -147,7 +148,8 @@
     <div class="bar">
       <a class="brand" id="home" href="./"><svg aria-hidden="true"><use href="#web"/></svg>Jobwatch</a>
       <span class="when"><svg class="i" aria-hidden="true"><use href="#cal"/></svg><span id="when"></span></span>
-      <a class="btn" id="cta" href="https://t.me/job_watch" target="_blank" rel="noopener">Telegram <svg class="i" aria-hidden="true"><use href="#out"/></svg></a>
+      <a class="btn" id="pdf" href="jobwatch.pdf" title="Download this list as a PDF" hidden>PDF <svg class="i" aria-hidden="true"><use href="#down"/></svg></a>
+      <a class="btn" id="cta" href="https://telegram.me/job_watch" target="_blank" rel="noopener">Telegram <svg class="i" aria-hidden="true"><use href="#out"/></svg></a>
       <button class="icon" id="theme" aria-label="Switch between dark and light"><svg class="i" aria-hidden="true"><use href="#sun"/></svg></button>
     </div>
     <h1>Early-career tech jobs in India</h1>
@@ -219,6 +221,11 @@
     return;
   }
   const jobs = data.jobs || [], c = data.counts || {};
+  if (data.pdf && !edition) {  // the day its PDF was made for; the site keeps the latest one only
+    $('pdf').href = 'jobwatch.pdf?d=' + data.pdf;
+    $('pdf').download = `Jobwatch-${new Date(data.pdf + 'T00:00').toLocaleDateString('en-GB', {day: '2-digit', month: 'short', year: 'numeric'}).replace(/ /g, '-')}.pdf`;
+    $('pdf').hidden = false;
+  }
   // Launch only: the live board opens on every role an employer posted in the last week, not just the day's own. The
   // day's editions, PDF and post are untouched. On the live board it ends by itself with the first list after this day; the
   // one saved launch edition says data.launch and keeps it, so leave that part in new pages only if another is made.
