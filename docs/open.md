@@ -1087,7 +1087,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Java Engineer (Back-End & Microservices) - Bangalore, India** · Bengaluru · 2+ yrs · [apply](https://jobs.lever.co/zimperium/6b50bb8b-2a86-4e93-8c17-39b66f3e0789)
 
 **Zocdoc**
-- **Provider Data Operations Associate** · Pune · 2+ yrs · [apply](https://job-boards.greenhouse.io/zocdoc/jobs/8448639) · 2 openings, all on the web page
+- **Provider Data Operations Associate** · Pune · 2+ yrs · [apply](https://job-boards.greenhouse.io/zocdoc/jobs/8448638) 🆕 · 2 openings, all on the web page
 - **SDET** · Pune · 2+ yrs · [apply](https://job-boards.greenhouse.io/zocdoc/jobs/8435210)
 
 ## Worth a look (6920)
@@ -1372,7 +1372,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 **Evernorth (Cigna)**
 - **Administrative Services Associate Representative** · Bengaluru · exp. not stated · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26013406EXTERNALENUS)
 - **HIH - Accounting Associate Advisor** · Hyderabad · exp. not stated · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26011138EXTERNALENUS)
-- **HIH - Co-Op/Intern (Non-US Only)** · Hyderabad · fresher · internship · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26015537EXTERNALENUS) · 2 openings, all on the web page
+- **HIH - Co-Op/Intern (Non-US Only)** · Hyderabad · fresher · internship · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26013777EXTERNALENUS) 🆕 · 2 openings, all on the web page
 - **HIH – User Experience Design Associate Advisor - HIH - Evernorth** · Hyderabad · exp. not stated · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26011146EXTERNALENUS) · 2 openings, all on the web page
 - **Integration Platform Leader - Cigna Healthcare** · Bengaluru · exp. not stated · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26011148EXTERNALENUS)
 - **Machine Learning Advisor - HIH - Evernorth** · Hyderabad · exp. not stated · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26012648EXTERNALENUS) · 3 openings, all on the web page
@@ -1468,7 +1468,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Vendor Management Analyst** · Bengaluru · exp. not stated · [apply](https://careers.hpe.com/us/en/job/HPE1US1212118EXTERNALENUS)
 
 **HSBC**
-- **AM Employee Workplace Solutions, MSF** · Bengaluru, Pune · exp. not stated · [apply](https://portal.careers.hsbc.com/careers/job/563774612821038) · 2 openings, all on the web page
+- **AM Employee Workplace Solutions, MSF** · Pune, Bengaluru · exp. not stated · [apply](https://portal.careers.hsbc.com/careers/job/563774612447539) · 2 openings, all on the web page
 - **Analyst - Global Banking** · Bengaluru · exp. not stated · [apply](https://portal.careers.hsbc.com/careers/job/563774612659801)
 - **CA Industrial Trainee** · Mumbai, Bengaluru · fresher · full-time · [apply](https://portal.careers.hsbc.com/careers/job/563774612362200) · 3 openings, all on the web page
 - **Consultant Specialist** · Hyderabad · exp. not stated · [apply](https://portal.careers.hsbc.com/careers/job/563774612718274)
@@ -1762,7 +1762,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **ERP Fusion Finance/PPM/Risk/ AHCS Consultant** · India · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351808) · 2 openings, all on the web page
 - **Financial Analyst 3** · Bengaluru · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348982) · 5 openings, all on the web page
 - **Financial Analyst 4 Corp FP&A** · Bengaluru · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340594)
-- **Forward Deployed Engineer 2** · Hyderabad · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355423) 🆕 · 3 openings, all on the web page
+- **Forward Deployed Engineer 2** · Hyderabad · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355421) 🆕 · 3 openings, all on the web page
 - **Network Services Engineer 2** · India · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350405)
 - **Oracle ERP Fusion Finance implementation Consultant** · India · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340310) · 2 openings, all on the web page
 - **Oracle Fusion Cloud - HCM Techno Functional Consultant** · Bengaluru · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351913)
@@ -2436,7 +2436,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Network Engineer (L2 & L3)** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/20000410020/network-engineer-l2-l3/) 🆕
 - **Requirement for (L2 & L3): 1. Linux, 2. Oracle DBA** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/20000410008/requirement-for-l2-l3-1-linux-2-oracle-dba/) 🆕
 - **System Specialist - Tier II (Developer Solutions)** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/47709/system-specialist-tier-ii-developer-solutions/)
-- **Technical Analyst** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/00071223349/technical-analyst/) 🆕 · 3 openings, all on the web page
+- **Technical Analyst** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/00071223345/technical-analyst/) 🆕 · 3 openings, all on the web page
 
 **Comcast**
 - **Development Engineer 4** · Chennai · exp. not stated · [apply](https://jobs.comcast.com/job/chennai/development-engineer-4/45483/101937894400) · 3 openings, all on the web page
@@ -2736,10 +2736,10 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Applied AI Engineer** · India · 0–2 yrs (est.) · AI / ML · [apply](https://www.gnani.ai/careers)
 
 **GSK**
-- **Engineer II, Data Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/us/en/job/GHVGPAGB450241EXTERNALENUS) · 2 openings, all on the web page
-- **Engineer II, Full Stack Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/us/en/job/GHVGPAGB453069EXTERNALENUS) · 2 openings, all on the web page
+- **Engineer II, Data Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/gb/en/job/GHVGPAGB450241EXTERNALENGB) · 2 openings, all on the web page
+- **Engineer II, Full Stack Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/gb/en/job/GHVGPAGB453069EXTERNALENGB) 🆕 · 2 openings, all on the web page
 - **Engineer II-Technical Data Product Owner** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/us/en/job/GHVGPAGB453238EXTERNALENUS)
-- **TEST JR-do not apply** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/us/en/job/GHVGPAGB449693EXTERNALENUS) · 2 openings, all on the web page
+- **TEST JR-do not apply** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/gb/en/job/GHVGPAGB449693EXTERNALENGB) · 2 openings, all on the web page
 
 **Hindustan Unilever**
 - **15 साल के लड़के ने बनाया AI एजेंट, खुद की हैंडराइटिंग में करता है होमवर्क** · India · exp. not stated · [apply](https://www.livehindustan.com/career/15-year-old-boy-builds-ai-agent-to-do-homework-in-his-handwriting-using-3d-printer-201798512496400.html) 🆕
@@ -3322,7 +3322,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 
 **Thermo Fisher Scientific**
 - **Business Analyst II, ERP COE** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01371188EXTERNALENGLOBAL)
-- **CDM Programmer II** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01380034EXTERNALENGLOBAL) 🆕 · 3 openings, all on the web page
+- **CDM Programmer II** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01357634EXTERNALENGLOBAL) 🆕 · 3 openings, all on the web page
 - **CDM programmer II ( SAS )** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01379364EXTERNALENGLOBAL)
 - **Centralize Monitoring Analyst I** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01378523EXTERNALENGLOBAL)
 - **Centralized Monitoring Analyst I** · Remote · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01378524EXTERNALENGLOBAL)
@@ -3401,7 +3401,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **UX/UI Intern** · Delhi · fresher · internship · [apply](https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000005587039/UX-UI-Intern)
 
 **Wells Fargo**
-- **Associate Fraud & Claims Operations Representative** · Hyderabad, Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-594176/associate-fraud-claims-operations-representative/) · 3 openings, all on the web page
+- **Associate Fraud & Claims Operations Representative** · Bengaluru, Hyderabad · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-592049/associate-fraud-claims-operations-representative/) 🆕 · 3 openings, all on the web page
 - **Associate Operations Processor** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-587655/associate-operations-processor/)
 - **Commercial Loan Closing Associate - Loan IQ (LIQ) / Loan Syndication, Loan Operations** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-586945/commercial-loan-closing-associate-loan-iq-liq-loan-syndication-loan-operations/)
 - **Institutional Investment Operations Associate** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-584632/institutional-investment-operations-associate/)
@@ -3464,7 +3464,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 
 **Accenture**
 - **Associate Engineer - Manual Testing** · Kochi · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=R00357314_en&title=Associate%20Engineer%20-%20Manual%20Testing) 🆕
-- **Network & Svcs Operation Associate** · Mumbai · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01681430_en&title=Network%20%26%20Svcs%20Operation%20Associate) 🆕 · 2 openings, all on the web page
+- **Network & Svcs Operation Associate** · Mumbai · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01681414_en&title=Network%20%26%20Svcs%20Operation%20Associate) 🆕 · 2 openings, all on the web page
 - **Packaged App Development Associate** · Bengaluru · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675864_en&title=Packaged%20App%20Development%20Associate)
 
 **AccioJob**
@@ -4392,12 +4392,12 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Power Platform Developer (m/f/d) \| Power Apps & Power Automate** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV397549ENGLOBALEXTERNAL)
 - **Project Analyst** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV396743ENGLOBALEXTERNAL)
 - **Software Engineer** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV383326ENGLOBALEXTERNAL)
-- **Specialist - Process Automation - VDC** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398164ENGLOBALEXTERNAL) 🆕 · 2 openings, all on the web page
+- **Specialist - Process Automation - VDC** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398158ENGLOBALEXTERNAL) 🆕 · 2 openings, all on the web page
 - **System Support Specialist** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV391041ENGLOBALEXTERNAL)
 - **Video Coder** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398745ENGLOBALEXTERNAL)
 
 **Diebold Nixdorf**
-- **Associate Service Desk Representative** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888) · 2 openings, all on the web page
+- **Associate Service Desk Representative** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20756) 🆕 · 2 openings, all on the web page
 - **Network and Systems Administration Analyst (DIA, VPLS & DCI, Telecom, LTE)** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20935)
 
 **Digantara**
@@ -4628,7 +4628,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 
 **Equifax**
 - **Junior Collector** · Place not stated · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00180852/junior-collector/)
-- **Software Engineer II** · Thiruvananthapuram, Pune · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00180775/software-engineer-ii/) 🆕 · 2 openings, all on the web page
+- **Software Engineer II** · Pune, Thiruvananthapuram · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00179308/software-engineer-ii/) 🆕 · 2 openings, all on the web page
 - **Strategy Consultant** · Place not stated · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00180851/strategy-consultant/)
 
 **Ergomed**
@@ -4753,7 +4753,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Data Analyst** · Gurugram · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23709)
 - **Data Analyst (Advanced Excel and Power BI)** · Gurugram · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15714)
 - **Data Analytics AI ML** · Bengaluru · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23395)
-- **Data Engineer** · Pune, Noida, Gurugram · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20440) · 5 openings, all on the web page
+- **Data Engineer** · Gurugram, Pune, Noida · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/16557) 🆕 · 5 openings, all on the web page
 - **Data Optimization Analyst** · Bengaluru · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23850) · 2 openings, all on the web page
 - **Data Scientist** · Gurugram · exp. not stated · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22200)
 - **Data Scientist\_Gen AI** · Gurugram · 0–2 yrs (est.) · Data science · [apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20602)
@@ -4788,8 +4788,8 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Analyst - Forensics - National - ASU - Forensics - Discovery - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Discovery-Mumbai-MH-400028/1468074433/)
 - **Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1458568033/)
 - **Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Hyderabad** · Hyderabad · exp. not stated · [apply](https://careers.ey.com/ey/job/Hyderabad-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Hyderabad-500032/1459381833/) · 3 openings, all on the web page
-- **Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1445904633/) · 3 openings, all on the web page
-- **Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida** · Noida · exp. not stated · [apply](https://careers.ey.com/ey/job/Noida-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1458428133/) · 9 openings, all on the web page
+- **Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1426376333/) 🆕 · 3 openings, all on the web page
+- **Analyst - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida** · Noida · exp. not stated · [apply](https://careers.ey.com/ey/job/Noida-Analyst-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1425339333/) 🆕 · 9 openings, all on the web page
 - **Analyst - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Analyst-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1466617533/)
 - **Associate - Assurance - National - ASU - FAAS - Financial&AccountingAdv - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Associate-Assurance-National-ASU-FAAS-Financial&AccountingAdv-Gurgaon-HR-122003/1465692633/) · 10 openings, all on the web page
 - **Associate - CRM Support-PACE centralised support** · Kochi · exp. not stated · [apply](https://careers.ey.com/ey/job/Kochi-Associate-CRM-Support-PACE-centralised-support-KL-682303/1454256033/)
@@ -4814,7 +4814,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Associate Consultant - Business Consulting Risk - CHS - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-CHS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1461416833/)
 - **Associate Consultant - Business Consulting Risk - FS - CNS - Risk - FSRM - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-FSRM-Mumbai-MH-400028/1444254633/) · 2 openings, all on the web page
 - **Associate Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Bangalore-KA-560001/1455315633/) 🆕
-- **Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1467252733/) · 5 openings, all on the web page
+- **Associate Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1463330333/) 🆕 · 5 openings, all on the web page
 - **Associate Consultant - Business Consulting Risk - National - CNS - Risk - Digital Risk - Pune** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Digital-Risk-Pune-MH-400028/1421475733/) 🆕
 - **Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Gurgaon-HR-122003/1458540433/) · 4 openings, all on the web page
 - **Associate Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Mumbai-MH-400028/1448445233/) · 6 openings, all on the web page
@@ -4839,7 +4839,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Associate Consultant - Tech Consulting - National - CNS - TC - DIGITAL ENGINEERING - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Tech-Consulting-National-CNS-TC-DIGITAL-ENGINEERING-Gurgaon-HR-122003/1466599633/)
 - **Associate Consultant - Tech Consulting - National - CNS - TC - SAP - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-National-CNS-TC-SAP-Mumbai-MH-400028/1466293633/)
 - **Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1459371333/) 🆕 · 2 openings, all on the web page
-- **Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1458572733/) · 5 openings, all on the web page
+- **Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1420096433/) 🆕 · 5 openings, all on the web page
 - **Associate Consultant-Tech Consulting-FS-CNS-TC-Technology Strategy & Transformation-Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Associate-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466133133/) 🆕
 - **BTS-US-QS-Advanced Analyst** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-BTS-US-QS-Advanced-Analyst-KA-560016/1462838833/)
 - **CBS-AWS-SSR-EA CoE-Associate-Executive Assistant** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-CBS-AWS-SSR-EA-CoE-Associate-Executive-Assistant-KA-560048/1467557233/)
@@ -4862,7 +4862,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Consultant - Business Consulting PI - TMT - CNS - BC - FINANCE - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bangalore-KA-560001/1443446033/) · 4 openings, all on the web page
 - **Consultant - Business Consulting PI - TMT - CNS - BC - FINANCE - Bengaluru** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bengaluru-KA-560001/1466144433/)
 - **Consultant - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1455376533/) 🆕
-- **Consultant - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1439277533/) · 5 openings, all on the web page
+- **Consultant - Business Consulting Risk - AMI - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-AMI-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1439275633/) 🆕 · 5 openings, all on the web page
 - **Consultant - Business Consulting Risk - CHS - CNS - Risk - Digital Risk - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-CHS-CNS-Risk-Digital-Risk-Gurgaon-HR-122003/1455101233/) · 6 openings, all on the web page
 - **Consultant - Business Consulting Risk - CHS - CNS - Risk - Process & Controls - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-CHS-CNS-Risk-Process-&-Controls-Gurgaon-HR-122003/1432917933/) · 3 openings, all on the web page
 - **Consultant - Business Consulting Risk - CHS - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-CHS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1427660433/)
@@ -4872,7 +4872,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Consultant - Business Consulting Risk - FS - CNS - RISK - FSRM - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-RISK-FSRM-Mumbai-MH-400028/1457849233/) · 13 openings, all on the web page
 - **Consultant - Business Consulting Risk - FS - CNS - Risk - Process & Controls - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-FS-CNS-Risk-Process-&-Controls-Mumbai-MH-400028/1458471633/) · 6 openings, all on the web page
 - **Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Gurgaon-HR-122003/1457001633/) · 8 openings, all on the web page
-- **Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Noida** · Noida · exp. not stated · [apply](https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Noida-UP-201301/1465770233/) · 2 openings, all on the web page
+- **Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Noida** · Noida · exp. not stated · [apply](https://careers.ey.com/ey/job/Noida-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Noida-UP-201301/1462494833/) 🆕 · 2 openings, all on the web page
 - **Consultant - Business Consulting Risk - National - CNS - Risk - Risk Management - Pune** · Pune · exp. not stated · [apply](https://careers.ey.com/ey/job/Pune-Consultant-Business-Consulting-Risk-National-CNS-Risk-Risk-Management-Pune-MH-411001/1459665733/) 🆕
 - **Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1449679033/) · 9 openings, all on the web page
 - **Consultant - Business Consulting Risk - TMT - CNS - Risk - Digital Risk - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Business-Consulting-Risk-TMT-CNS-Risk-Digital-Risk-Mumbai-MH-400028/1463865633/) 🆕
@@ -4884,17 +4884,17 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Consultant - Forensics - National - ASU - Forensics - Discovery - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Discovery-Mumbai-MH-400028/1445665533/) · 2 openings, all on the web page
 - **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Bangalore-KA-560001/1448763133/) · 5 openings, all on the web page
 - **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Chennai** · India · exp. not stated · [apply](https://careers.ey.com/ey/job/Kancheepuram-District-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Chennai-603103/1409435133/)
-- **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1446357233/) · 5 openings, all on the web page
-- **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1427177633/) · 25 openings, all on the web page
-- **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida** · Noida · exp. not stated · [apply](https://careers.ey.com/ey/job/Noida-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1454847233/) 🆕 · 2 openings, all on the web page
+- **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1437775633/) 🆕 · 5 openings, all on the web page
+- **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Mumbai-MH-400028/1419404933/) 🆕 · 25 openings, all on the web page
+- **Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Noida** · Noida · exp. not stated · [apply](https://careers.ey.com/ey/job/Noida-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Noida-UP-201304/1454655233/) 🆕 · 2 openings, all on the web page
 - **Consultant - PAS WKFA - NAT - CNS - PC - TALENT - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-PAS-WKFA-NAT-CNS-PC-TALENT-Gurgaon-HR-122003/1469076133/) · 8 openings, all on the web page
 - **Consultant - Risk Consulting - ESG (Environmental, Social and Governance) - Mumbai/ Bangalore** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Risk-Consulting-ESG-%28Environmental%2C-Social-and-Governance%29-Mumbai-Bangalore-MH-400028/1427070033/) 🆕
 - **Consultant - Risk Consulting- FMCG/ Retail- Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Risk-Consulting-FMCG-Retail-Mumbai-MH-400028/1427658333/)
 - **Consultant - Tech Consulting - FS - CNS - TC - Cyber Security - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Cyber-Security-Mumbai-MH-400028/1466123933/) · 3 openings, all on the web page
-- **Consultant - Tech Consulting - FS - CNS - TC - TECHNOLOGY STRATEGY & TRANSFORMATION - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-TECHNOLOGY-STRATEGY-&-TRANSFORMATION-Mumbai-MH-400028/1467557433/) · 4 openings, all on the web page
+- **Consultant - Tech Consulting - FS - CNS - TC - Technology Strategy & Transformation - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-FS-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466131733/) 🆕 · 4 openings, all on the web page
 - **Consultant - Tech Consulting - GOV - CNS - TC - Technology Strategy & Transformation - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-GOV-CNS-TC-Technology-Strategy-&-Transformation-Mumbai-MH-400028/1466217033/) 🆕
 - **Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Bangalore-KA-560001/1466660433/)
-- **Consultant - Tech Consulting - National - CNS - TC - AI and Data - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Tech-Consulting-National-CNS-TC-AI-and-Data-Gurgaon-HR-122003/1466254233/) · 3 openings, all on the web page
+- **Consultant - Tech Consulting - National - CNS - TC - AI AND DATA - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Tech-Consulting-National-CNS-TC-AI-AND-DATA-Gurgaon-HR-122003/1446519033/) 🆕 · 3 openings, all on the web page
 - **Consultant - Tech Consulting - National - CNS - TC - AI and Data - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Consultant-Tech-Consulting-National-CNS-TC-AI-and-Data-Mumbai-MH-400028/1466258033/) 🆕
 - **Consultant - Tech Consulting - National - CNS - TC - Cyber Security - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Consultant-Tech-Consulting-National-CNS-TC-Cyber-Security-Bangalore-KA-560001/1466569633/) · 2 openings, all on the web page
 - **Consultant - Tech Consulting - National - CNS - TC - DIGITAL ENGINEERING - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Consultant-Tech-Consulting-National-CNS-TC-DIGITAL-ENGINEERING-Gurgaon-HR-122003/1466598933/)
@@ -4905,9 +4905,9 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **DE-Digital Architecture-Digital Engineering TMT Leader-GDS** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-DE-Digital-Architecture-Digital-Engineering-TMT-Leader-GDS-KA-560016/1399279133/) 🆕
 - **DE-ET-Full Stack Developer with AI - Microsoft** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-DE-ET-Full-Stack-Developer-with-AI-Microsoft-KA-560016/1463021733/) 🆕
 - **DE-Mainframe Engineer-GDSF02** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-DE-Mainframe-Engineer-GDSF02-KA-560016/1467087933/) 🆕
-- **Executive - Business Consulting Risk - National - CBS - RM - Proj & Operations - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Executive-Business-Consulting-Risk-National-CBS-RM-Proj-&-Operations-Bangalore-KA-560001/1435865333/) 🆕 · 2 openings, all on the web page
+- **Executive - Business Consulting Risk - National - CBS - RM - Proj & Operations - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Executive-Business-Consulting-Risk-National-CBS-RM-Proj-&-Operations-Bangalore-KA-560001/1435860933/) 🆕 · 2 openings, all on the web page
 - **Executive - Business Consulting Risk - National - CBS - RM - Proj & Operations - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Executive-Business-Consulting-Risk-National-CBS-RM-Proj-&-Operations-Gurgaon-HR-122003/1448740033/)
-- **Executive - Business Consulting Risk - National - CBS - RM - Proj & Operations - Pune** · Pune · exp. not stated · [apply](https://careers.ey.com/ey/job/Pune-Executive-Business-Consulting-Risk-National-CBS-RM-Proj-&-Operations-Pune-MH-411001/1448723133/) · 2 openings, all on the web page
+- **Executive - Business Consulting Risk - National - CBS - RM - Proj & Operations - Pune** · Pune · exp. not stated · [apply](https://careers.ey.com/ey/job/Pune-Executive-Business-Consulting-Risk-National-CBS-RM-Proj-&-Operations-Pune-MH-411001/1435874833/) 🆕 · 2 openings, all on the web page
 - **Executive - HR - Operations - HRBP - CBS - TAL - TALENT CONSULTING - Ahmedabad** · Ahmedabad · exp. not stated · [apply](https://careers.ey.com/ey/job/Ahmedabad-Executive-HR-Operations-HRBP-CBS-TAL-TALENT-CONSULTING-Ahmedabad-GJ-380059/1464377933/) 🆕
 - **Executive - Markets - National - CBS - C&I - Digital Products & Solutions - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Executive-Markets-National-CBS-C&I-Digital-Products-&-Solutions-Bangalore-KA-560001/1446369133/) 🆕
 - **Executive Assistant - Operations - Operations - CBS - AWS - CBS EXEC ASSISTANTS - Kolkata** · Kolkata · exp. not stated · [apply](https://careers.ey.com/ey/job/Kolkata-Executive-Assistant-Operations-Operations-CBS-AWS-CBS-EXEC-ASSISTANTS-Kolkata-700016/1422756733/) · 2 openings, all on the web page
@@ -4934,7 +4934,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Project Consultant - Business Consulting PI - GOV - CNS - BC - Transformation Delivery - Noida** · Noida · exp. not stated · [apply](https://careers.ey.com/ey/job/Noida-Project-Consultant-Business-Consulting-PI-GOV-CNS-BC-Transformation-Delivery-Noida-UP-201304/1465689433/) · 4 openings, all on the web page
 - **Project Consultant - Business Consulting PI - TMT - CNS - BC - FINANCE - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Bangalore-KA-560001/1428137833/) · 2 openings, all on the web page
 - **Project Consultant - Business Consulting PI - TMT - CNS - BC - FINANCE - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Project-Consultant-Business-Consulting-PI-TMT-CNS-BC-FINANCE-Gurgaon-HR-122003/1455238733/) · 7 openings, all on the web page
-- **Project Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1460614933/) · 20 openings, all on the web page
+- **Project Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Mumbai** · Mumbai · exp. not stated · [apply](https://careers.ey.com/ey/job/Mumbai-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Mumbai-MH-400028/1459897633/) 🆕 · 20 openings, all on the web page
 - **Project Consultant - Business Consulting Risk - FS - CNS - RISK - PROCESS & CONTROLS - Pune** · Pune · exp. not stated · [apply](https://careers.ey.com/ey/job/Pune-Project-Consultant-Business-Consulting-Risk-FS-CNS-RISK-PROCESS-&-CONTROLS-Pune-MH-411001/1453716133/) · 2 openings, all on the web page
 - **Project Consultant - Business Consulting Risk - TMT - CNS - RISK - DIGITAL RISK - Bangalore** · Bengaluru · exp. not stated · [apply](https://careers.ey.com/ey/job/Bengaluru-Project-Consultant-Business-Consulting-Risk-TMT-CNS-RISK-DIGITAL-RISK-Bangalore-KA-560001/1460246733/) 🆕
 - **Project Consultant - Forensics - National - ASU - Forensics - Investigations & Compliance - Gurgaon** · Gurugram · exp. not stated · [apply](https://careers.ey.com/ey/job/Gurugram-Project-Consultant-Forensics-National-ASU-Forensics-Investigations-&-Compliance-Gurgaon-HR-122003/1460163733/) 🆕
@@ -7116,7 +7116,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Applications Developer (Location - Chennai) - Fullstack Angular & \>net** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25009896EXTERNALENGLOBAL)
 - **Applications Developer .Net, SQL & Angular** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25007133EXTERNALENGLOBAL)
 - **Applications Developer – Data Analyst, Data Science, Python, GCP, ML** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25032272EXTERNALENGLOBAL)
-- **Applications Devt Associate** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26013571EXTERNALENGLOBAL) · 2 openings, all on the web page
+- **Applications Devt Associate** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25029948EXTERNALENGLOBAL) · 2 openings, all on the web page
 - **Associate App Developer (BOBJ)** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25046472EXTERNALENGLOBAL)
 - **Associate Data Analyst – Looker, PowerBI, DAX, SQL, Python, R, SSAS, C#, .NET, GCP** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25032369EXTERNALENGLOBAL)
 - **Billing - IBM GD Hiring - Applications Developer** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25025396EXTERNALENGLOBAL)
@@ -7130,12 +7130,12 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **Data Scientist- Pytorch/ TensorFlow** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25014875EXTERNALENGLOBAL)
 - **DocuSign Workflow Developer** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25032200EXTERNALENGLOBAL)
 - **Financial Reporting Analyst** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25007779EXTERNALENGLOBAL)
-- **GBS Preferred Cust Associate** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26017590EXTERNALENGLOBAL) · 8 openings, all on the web page
+- **GBS Preferred Cust Associate** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26017539EXTERNALENGLOBAL) · 8 openings, all on the web page
 - **GCP Infrastructure Engineer - Google Cloud, Terraform, Python, Bash, GKE, CI/CD** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25032280EXTERNALENGLOBAL)
 - **Google Cloud Infrastructure Support Engineer** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR24002019EXTERNALENGLOBAL)
 - **Hire Ahead - Intermediate Application Developer - .Net Full Stack** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25003600EXTERNALENGLOBAL)
 - **Hire Ahead-Intermediate Application Developer- Java** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25003563EXTERNALENGLOBAL)
-- **Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25032390EXTERNALENGLOBAL) · 2 openings, all on the web page
+- **Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25032388EXTERNALENGLOBAL) · 2 openings, all on the web page
 - **Intermediate App Developer-Dev ops** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR23035174EXTERNALENGLOBAL)
 - **Intermediate Application Developer** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26021076EXTERNALENGLOBAL)
 - **Intermediate Application Developer - Angular/Node JS with Google Cloud Experience** · Chennai · exp. not stated · [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR25033123EXTERNALENGLOBAL)
@@ -7410,7 +7410,7 @@ This file lists everything open, not just this week. 692 roles plus 6920 worth a
 - **ITSM\_Integration\_Engineer** · Hyderabad · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101850EXTERNALENIN)
 - **ITT-Xoriant CloudRho - Consultant** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101574EXTERNALENIN)
 - **Java Associate** · Bengaluru · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101701EXTERNALENIN) · 2 openings, all on the web page
-- **Java Backend Developer** · Pune · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101641EXTERNALENIN) · 2 openings, all on the web page
+- **Java Backend Developer** · Pune · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101617EXTERNALENIN) 🆕 · 2 openings, all on the web page
 - **Java developer** · Pune · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP100114EXTERNALENIN) · 4 openings, all on the web page
 - **Java Frontend Developer** · Pune · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101619EXTERNALENIN)
 - **Java FSD** · Mumbai · exp. not stated · [apply](https://careers.xoriant.com/in/en/job/XAAXAAGBP101901EXTERNALENIN)

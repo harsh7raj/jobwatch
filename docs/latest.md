@@ -15,7 +15,7 @@ Browse and filter on the web: https://harsh7raj.github.io/jobwatch/
 ### Tier A · 3 roles from 1 company
 
 **Amazon**
-- **BIE, Speed Benchmarking, CXBT Capability Team** · Bengaluru · 2+ yrs · [apply](https://www.amazon.jobs/en/jobs/10637852/bie-speed-benchmarking-cxbt-capability-team) · 2 openings, all on the web page
+- **BIE, Speed Benchmarking, CXBT Capability Team** · Bengaluru · 2+ yrs · [apply](https://www.amazon.jobs/en/jobs/10637851/bie-speed-benchmarking-cxbt-capability-team) · 2 openings, all on the web page
 - **Data Scientist, International Seller Services** · Bengaluru · 2+ yrs · internship · [apply](https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services)
 
 ---
@@ -293,7 +293,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Quantitative Investment Solutions (QIS) Trading, AS** · Mumbai · exp. not stated · [apply](https://careers.db.com/professionals/search-roles/#/professional/job/76954)
 
 **Evernorth (Cigna)**
-- **HIH - Co-Op/Intern (Non-US Only)** · Hyderabad · fresher · internship · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26015537EXTERNALENUS) · 2 openings, all on the web page
+- **HIH - Co-Op/Intern (Non-US Only)** · Hyderabad · fresher · internship · [apply](https://jobs.thecignagroup.com/us/en/job/CIGNUS26013777EXTERNALENUS) · 2 openings, all on the web page
 
 **F5**
 - **Cloud Infrastructure / Platform Engineer - FinOps** · Hyderabad · exp. not stated · [apply](https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/Hyderabad-SEZ/Cloud-Infrastructure---Platform-Engineer---FinOps_RP1039790)
@@ -301,7 +301,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **GE HealthCare**
 - **Full Stack AI Engineer - eCommerce** · Bengaluru · exp. not stated · [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051395EXTERNALENGLOBAL)
-- **Graduate Engineer Trainee** · Bengaluru · fresher · full-time · [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051615EXTERNALENGLOBAL) · 2 openings, all on the web page
+- **Graduate Engineer Trainee** · Bengaluru · fresher · full-time · [apply](https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051462EXTERNALENGLOBAL) · 2 openings, all on the web page
 
 **Glean**
 - **CA Industrial Trainee** · Bengaluru · fresher · full-time · [apply](https://job-boards.greenhouse.io/gleanwork/jobs/4766971005)
@@ -414,7 +414,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 **Oracle (OCI, Oracle Health)**
 - **Billing Analyst- Netsuite** · Bengaluru · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352830)
 - **Core Infrastructure Engineer 2** · Bengaluru · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349631)
-- **Forward Deployed Engineer 2** · Hyderabad · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355423) · 3 openings, all on the web page
+- **Forward Deployed Engineer 2** · Hyderabad · exp. not stated · [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355421) · 3 openings, all on the web page
 
 **PayPal**
 - **Software Engineer** · Chennai, Bengaluru · exp. not stated · [apply](https://paypal.eightfold.ai/careers/job/274923957890-software-engineer-chennai-tamil-nadu-india?domain=paypal.com) · 2 openings, all on the web page
@@ -647,7 +647,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Network Engineer (L2 & L3)** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/20000410020/network-engineer-l2-l3/)
 - **Requirement for (L2 & L3): 1. Linux, 2. Oracle DBA** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/20000410008/requirement-for-l2-l3-1-linux-2-oracle-dba/)
 - **System Specialist - Tier II (Developer Solutions)** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/47709/system-specialist-tier-ii-developer-solutions/)
-- **Technical Analyst** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/00071223349/technical-analyst/) · 3 openings, all on the web page
+- **Technical Analyst** · Place not stated · exp. not stated · [apply](https://careers.cognizant.com/global-en/jobs/00071223345/technical-analyst/) · 3 openings, all on the web page
 
 **Comcast**
 - **Development Engineer 4** · Chennai · exp. not stated · [apply](https://jobs.comcast.com/job/chennai/development-engineer-4/45483/101937894400) · 3 openings, all on the web page
@@ -736,7 +736,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - …and 11 more from GE Vernova in `open.md` and on the web page
 
 **GSK**
-- **Engineer II, Full Stack Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/us/en/job/GHVGPAGB453069EXTERNALENUS) · 2 openings, all on the web page
+- **Engineer II, Full Stack Engineer** · Bengaluru · exp. not stated · [apply](https://jobs.gsk.com/gb/en/job/GHVGPAGB453069EXTERNALENGB) · 2 openings, all on the web page
 
 **Hindustan Unilever**
 - **15 साल के लड़के ने बनाया AI एजेंट, खुद की हैंडराइटिंग में करता है होमवर्क** · India · exp. not stated · [apply](https://www.livehindustan.com/career/15-year-old-boy-builds-ai-agent-to-do-homework-in-his-handwriting-using-3d-printer-201798512496400.html)
@@ -748,7 +748,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **IP Analyst I** · Bengaluru · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164499)
 - **Mobile Automation Testing II** · Hyderabad · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163821)
 - **Mobile Developer II** · Hyderabad · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163820)
-- **Software Engr I** · Pune · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164541) · 2 openings, all on the web page
+- **Software Engr I** · Pune · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164138) · 2 openings, all on the web page
 - **Software Engr II** · Bengaluru · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163913) · 3 openings, all on the web page
 - **Systems Eng Supervisor** · Pune · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163731) · 2 openings, all on the web page
 - **Systems Engr II** · Pune · exp. not stated · [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164135) · 2 openings, all on the web page
@@ -945,7 +945,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Software Engineer - Agentic AI** · Hyderabad · exp. not stated · [apply](https://www.jointhehartford.com/job/7880/software-engineer-agentic-ai-information-technology-in-telangana-hyderabad/)
 
 **Thermo Fisher Scientific**
-- **CDM Programmer II** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01380034EXTERNALENGLOBAL) · 3 openings, all on the web page
+- **CDM Programmer II** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01357634EXTERNALENGLOBAL) · 3 openings, all on the web page
 - **Developer II** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01379652EXTERNALENGLOBAL)
 - **Scientist I, Molecular Biology** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01372981EXTERNALENGLOBAL)
 - **System Analyst II - Oracle Cloud PLM** · Bengaluru · exp. not stated · [apply](https://jobs.thermofisher.com/global/en/job/TFSCGLOBALR01379641EXTERNALENGLOBAL)
@@ -971,7 +971,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Graduate Apprentice Trainee** · India · fresher · full-time · [apply](https://jobs.volvogroup.com/job/Hosakote-Graduate-Apprentice-Trainee-562122/1373412355/) · 2 openings, all on the web page
 
 **Wells Fargo**
-- **Associate Fraud & Claims Operations Representative** · Hyderabad, Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-594176/associate-fraud-claims-operations-representative/) · 3 openings, all on the web page
+- **Associate Fraud & Claims Operations Representative** · Bengaluru, Hyderabad · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-592049/associate-fraud-claims-operations-representative/) · 3 openings, all on the web page
 - **Associate Operations Processor** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-587655/associate-operations-processor/)
 - **Institutional Investment Operations Associate** · Bengaluru · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-584632/institutional-investment-operations-associate/)
 - **Renewable Energy & Environmental Finance Analyst** · Place not stated · exp. not stated · [apply](https://www.wellsfargojobs.com/en/jobs/r-592447/renewable-energy-environmental-finance-analyst/)
@@ -996,7 +996,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Accenture**
 - **Associate Engineer - Manual Testing** · Kochi · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=R00357314_en&title=Associate%20Engineer%20-%20Manual%20Testing)
-- **Network & Svcs Operation Associate** · Mumbai · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01681430_en&title=Network%20%26%20Svcs%20Operation%20Associate) · 2 openings, all on the web page
+- **Network & Svcs Operation Associate** · Mumbai · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01681414_en&title=Network%20%26%20Svcs%20Operation%20Associate) · 2 openings, all on the web page
 - **Packaged App Development Associate** · Bengaluru · fresher · full-time · [apply](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675864_en&title=Packaged%20App%20Development%20Associate)
 
 **AccorHotel**
@@ -1106,7 +1106,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Subcon - Salesforce Financial Services Cloud** · Bengaluru · exp. not stated · [apply](https://jobs.birlasoft.com/job/Bengaluru-Subcon-Salesforce-Financial-Services-Cloud-INDI/62720144/)
 - **Technical Specialist-App Development** · Hyderabad, Pune, Bengaluru · exp. not stated · [apply](https://jobs.birlasoft.com/job/Hyderabad-Technical-Specialist-App-Development-INDI/62614744/) · 3 openings, all on the web page
 - **Technical Specialist-App Engg Services** · Pune · exp. not stated · [apply](https://jobs.birlasoft.com/job/Pune-Technical-Specialist-App-Engg-Services-INDI/53129744/) · 2 openings, all on the web page
-- **Technical Specialist-Testing Services** · Hyderabad · exp. not stated · [apply](https://jobs.birlasoft.com/job/Hyderabad-Technical-Specialist-Testing-Services-INDI/62719244/) · 2 openings, all on the web page
+- **Technical Specialist-Testing Services** · Hyderabad · exp. not stated · [apply](https://jobs.birlasoft.com/job/Hyderabad-Technical-Specialist-Testing-Services-INDI/62719144/) · 2 openings, all on the web page
 
 **BorgWarner**
 - **Application Engineer** · Place not stated · exp. not stated · [apply](https://www.borgwarner.com/careers/job-search?id=R2026-4976)
@@ -1190,11 +1190,11 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 - **Expert - Business Support** · Maharashtra, Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV394312ENGLOBALEXTERNAL) · 4 openings, all on the web page
 - **Expert - Process Automation** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV396874ENGLOBALEXTERNAL) · 2 openings, all on the web page
 - **Expert - Purchasing Support** · Mumbai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV381035ENGLOBALEXTERNAL)
-- **Specialist - Process Automation - VDC** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398164ENGLOBALEXTERNAL) · 2 openings, all on the web page
+- **Specialist - Process Automation - VDC** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398158ENGLOBALEXTERNAL) · 2 openings, all on the web page
 - **Video Coder** · Chennai · exp. not stated · [apply](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398745ENGLOBALEXTERNAL)
 
 **Diebold Nixdorf**
-- **Associate Service Desk Representative** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888) · 2 openings, all on the web page
+- **Associate Service Desk Representative** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20756) · 2 openings, all on the web page
 - **Network and Systems Administration Analyst (DIA, VPLS & DCI, Telecom, LTE)** · Hyderabad · exp. not stated · [apply](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20935)
 
 **DP World**
@@ -1257,7 +1257,7 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 **Equifax**
 - **Junior Collector** · Place not stated · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00180852/junior-collector/)
-- **Software Engineer II** · Thiruvananthapuram, Pune · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00180775/software-engineer-ii/) · 2 openings, all on the web page
+- **Software Engineer II** · Pune, Thiruvananthapuram · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00179308/software-engineer-ii/) · 2 openings, all on the web page
 - **Strategy Consultant** · Place not stated · exp. not stated · [apply](https://careers.equifax.com/en/jobs/j00180851/strategy-consultant/)
 
 **Ergomed**
@@ -1814,4 +1814,4 @@ The posting does not say how much experience it wants, or the AI was unsure; che
 
 Everything open (692 roles plus 6920 worth a look) is in `open.md` next to this file.
 
-Generated 29 Dec 2026 18:20 IST · 1714 sources on record. Report problems or missing companies on GitHub: https://github.com/harsh7raj/jobwatch/issues
+Generated 29 Dec 2026 19:38 IST · 1714 sources on record. Report problems or missing companies on GitHub: https://github.com/harsh7raj/jobwatch/issues
